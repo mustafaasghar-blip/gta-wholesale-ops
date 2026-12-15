@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-15T19:02:16",
+  "tables": {
+    "suppliers": {
+      "raw_rows": 19,
+      "cleaned_rows": 18,
+      "duplicates_removed": 1
+    },
+    "products": {
+      "raw_rows": 202,
+      "cleaned_rows": 200,
+      "duplicates_removed": 2,
+      "missing_unit_cost_imputed": 7
+    },
+    "customers": {
+      "raw_rows": 312,
+      "cleaned_rows": 300,
+      "duplicates_removed": 12,
+      "missing_emails_flagged": 18
+    },
+    "inventory": {
+      "raw_rows": 201,
+      "cleaned_rows": 200,
+      "duplicates_removed": 1,
+      "missing_allocated_imputed_zero": 6
+    },
+    "orders": {
+      "raw_rows": 5103,
+      "cleaned_rows": 5000,
+      "duplicates_removed": 85,
+      "invalid_qty_removed": 18,
+      "missing_discount_imputed_zero": 95,
+      "missing_status_imputed_pending": 75
+    },
+    "expenses": {
+      "raw_rows": 97,
+      "cleaned_rows": 96,
+      "duplicates_removed": 1
+    }
+  }
+}

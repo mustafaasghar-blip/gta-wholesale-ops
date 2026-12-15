@@ -1,0 +1,19 @@
+supplier_id,supplier_name,city,province,category_focus,lead_time_days,payment_terms,on_time_rate
+SUP-001,Ontario Pack & Box Ltd.,Mississauga,ON,Packaging & Disposables,3,Net 30,0.96
+SUP-002,Great Lakes Paper Co.,Brampton,ON,Packaging & Disposables,4,Net 30,0.94
+SUP-003,EcoWrap Canada Inc.,Vaughan,ON,Packaging & Disposables,6,Net 45,0.91
+SUP-004,CleanPro Chemical Corp.,Toronto,ON,Janitorial & Sanitation,2,Net 30,0.97
+SUP-005,Sanitex Distribution,Mississauga,ON,Janitorial & Sanitation,5,Net 30,0.93
+SUP-006,Niagara Hygiene Supply,Oakville,ON,Janitorial & Sanitation,4,Net 15,0.95
+SUP-007,Metro Culinary Goods,Toronto,ON,Foodservice Supplies,3,Net 30,0.92
+SUP-008,Golden Horseshoe Foods,Hamilton,ON,Foodservice Supplies,5,Net 30,0.9
+SUP-009,Apex Kitchen Supply,Markham,ON,Foodservice Supplies,4,Net 30,0.94
+SUP-010,Bay Street Office Direct,Toronto,ON,Office & Breakroom,2,Net 30,0.98
+SUP-011,Canuck Coffee & Pantry,North York,ON,Office & Breakroom,3,Net 15,0.95
+SUP-012,Stationery Hub Ontario,Richmond Hill,ON,Office & Breakroom,5,Net 30,0.92
+SUP-013,ShieldGuard Safety Inc.,Brampton,ON,Safety & PPE,7,Net 45,0.86
+SUP-014,CSA Workwear & Gear,Mississauga,ON,Safety & PPE,10,Net 30,0.84
+SUP-015,Industrial FirstAid Co.,Vaughan,ON,Safety & PPE,6,Net 30,0.91
+SUP-016,Trillium Plastics,Pickering,ON,Packaging & Disposables,8,Net 45,0.89
+SUP-017,NorthStar Janitorial,Scarborough,ON,Janitorial & Sanitation,4,Net 30,0.93
+SUP-018,CoreLine PPE Imports,Etobicoke,ON,Safety & PPE,12,Net 60,0.82

@@ -1,0 +1,301 @@
+customer_id,company_name,segment,city,postal_prefix,contact_name,email,phone,account_created,credit_limit
+CUS-0001,Thornhill Cafe,Cafe & Bakery,Mississauga,L5B,Olivia Chen,,(647) 704-2902,2023-04-10,5000.0
+CUS-0002,Junction Logistics,Corporate Office,Richmond Hill,L4C,Chloe Wong,chloe.wong@junctionlogist.ca,(437) 801-3531,2025-06-25,10000.0
+CUS-0003,Thornhill Physio,Logistics Warehouse,North York,M2N,Sarah Al-Mansoor,sarah.al-mansoor@thornhillphysi.ca,(416) 906-7070,2023-08-11,10000.0
+CUS-0004,Don Mills Bakery,Independent Restaurant,Oakville,L6H,Elena Lee,elena.lee@donmillsbakery.ca,(647) 262-7523,2023-10-10,5000.0
+CUS-0005,Lakeshore Grill,Retail & Grocery,Mississauga,L5B,Mei Desai,mei.desai@lakeshoregrill.ca,(416) 251-6464,2023-09-07,5000.0
+CUS-0006,High Park Catering,Catering & Events,Mississauga,L5B,Hannah Kowalski,hannah.kowalski@highparkcateri.ca,(905) 438-6383,2025-03-03,5000.0
+CUS-0007,Bayview Bistro,Catering & Events,Vaughan,L4K,Priya Nguyen,priya.nguyen@bayviewbistro.ca,(647) 378-2801,2024-11-07,2500.0
+CUS-0008,Queen St Bistro,Catering & Events,Oakville,L6H,Wei Martin,wei.martin@queenstbistro.ca,(647) 216-3854,2023-09-29,2500.0
+CUS-0009,Queen St Cafe,Independent Restaurant,Scarborough,M1P,Grace Smith,grace.smith@queenstcafe.ca,(437) 659-6931,2024-06-09,15000.0
+CUS-0010,Distillery Bakery,Independent Restaurant,Etobicoke,M9C,Grace Hassan,grace.hassan@distillerybake.ca,(647) 669-1510,2023-03-04,10000.0
+CUS-0011,Credit Valley Cafe,Independent Restaurant,Pickering,L1V,Fatima Macdonald,fatima.macdonald@creditvalleyca.ca,(416) 282-6277,2024-09-14,5000.0
+CUS-0012,Yorkville Logistics,Logistics Warehouse,Vaughan,L4K,Marcus Martin,marcus.martin@yorkvillelogis.ca,(647) 590-9692,2023-10-29,10000.0
+CUS-0013,Distillery Cafe,Catering & Events,Mississauga,L5B,Samir Tremblay,samir.tremblay@distillerycafe.ca,(905) 640-8398,2025-06-28,5000.0
+CUS-0014,Rouge Holdings,Corporate Office,North York,M2N,Sarah Tremblay,sarah.tremblay@rougeholdings.ca,(647) 637-6120,2024-11-12,7500.0
+CUS-0015,Halton Logistics,Corporate Office,Pickering,L1V,Noah Smith,noah.smith@haltonlogistic.ca,(416) 295-8075,2023-04-09,7500.0
+CUS-0016,Queen St Express,Logistics Warehouse,Toronto,M5V,Hannah Wong,hannah.wong@queenstexpress.ca,(647) 886-3002,2024-02-25,7500.0
+CUS-0017,Unionville Cafe,Independent Restaurant,Ajax,L1S,Sofia Desai,sofia.desai@unionvillecafe.ca,(647) 560-2697,2024-08-14,15000.0
+CUS-0018,Eglinton Logistics,Corporate Office,Pickering,L1V,Wei Tremblay,,(647) 769-7022,2023-04-28,7500.0
+CUS-0019,High Park Bakery,Catering & Events,Richmond Hill,L4C,Hannah Desai,hannah.desai@highparkbakery.ca,(416) 823-5381,2023-01-30,5000.0
+CUS-0020,Yonge Pharmacy,Medical/Dental Clinic,Oakville,L6H,Liam Singh,liam.singh@yongepharmacy.ca,(905) 779-7566,2023-03-13,5000.0
+CUS-0021,Square One Bistro,Retail & Grocery,Mississauga,L5B,Ethan Kowalski,ethan.kowalski@squareonebistr.ca,(437) 629-8432,2023-12-16,5000.0
+CUS-0022,Halton Pharmacy,Medical/Dental Clinic,Ajax,L1S,Kevin Desai,kevin.desai@haltonpharmacy.ca,(416) 253-3549,2023-06-11,15000.0
+CUS-0023,King West Dental,Corporate Office,Vaughan,L4K,Elena Bhatia,elena.bhatia@kingwestdental.ca,(437) 821-8242,2024-02-29,7500.0
+CUS-0024,Eglinton Supply,Medical/Dental Clinic,Mississauga,L5B,Sarah Tremblay,sarah.tremblay@eglintonsupply.ca,(647) 894-8972,2024-06-23,7500.0
+CUS-0025,King West Bakery,Logistics Warehouse,Richmond Hill,L4C,Olivia Patel,olivia.patel@kingwestbakery.ca,(905) 508-4460,2025-02-24,5000.0
+CUS-0026,Peel Physio,Corporate Office,Toronto,M5V,Grace Bhatia,grace.bhatia@peelphysio.ca,(905) 332-7229,2024-06-29,5000.0
+CUS-0027,Distillery Express,Catering & Events,Pickering,L1V,Chloe Smith,chloe.smith@distilleryexpr.ca,(437) 959-1693,2024-03-22,2500.0
+CUS-0028,Don Mills Dental,Logistics Warehouse,Oakville,L6H,Sarah Martin,sarah.martin@donmillsdental.ca,(437) 926-7843,2023-10-24,2500.0
+CUS-0029,Credit Valley Bistro,Cafe & Bakery,Oakville,L6H,Nadia Macdonald,nadia.macdonald@creditvalleybi.ca,(647) 290-8155,2025-05-14,2500.0
+CUS-0030,Dundas Cafe,Corporate Office,Etobicoke,M9C,Ethan Smith,ethan.smith@dundascafe.ca,(437) 517-6562,2023-08-15,7500.0
+CUS-0031,Spadina Dental,Retail & Grocery,Scarborough,M1P,Emma Hassan,emma.hassan@spadinadental.ca,(905) 994-6724,2023-12-26,5000.0
+CUS-0032,Dundas Physio,Medical/Dental Clinic,Brampton,L6T,Mei Singh,mei.singh@dundasphysio.ca,(905) 978-2234,2023-07-01,10000.0
+CUS-0033,Don Mills Grill,Logistics Warehouse,Pickering,L1V,Marcus Desai,marcus.desai@donmillsgrill.ca,(647) 842-6179,2023-06-04,10000.0
+CUS-0034,Yorkville Medical,Retail & Grocery,North York,M2N,Sofia Al-Mansoor,sofia.al-mansoor@yorkvillemedic.ca,(416) 560-9312,2023-03-17,7500.0
+CUS-0035,King West Roasters,Catering & Events,Oakville,L6H,Sofia Smith,,(416) 829-9307,2024-01-29,10000.0
+CUS-0036,High Park Express,Independent Restaurant,Ajax,L1S,Omar Martin,omar.martin@highparkexpres.ca,(905) 529-8792,2024-05-28,5000.0
+CUS-0037,King West Grill,Catering & Events,Mississauga,L5B,Lucas Smith,lucas.smith@kingwestgrill.ca,(905) 240-5059,2024-12-25,10000.0
+CUS-0038,Don Mills Supply,Logistics Warehouse,Scarborough,M1P,Arjun Lee,arjun.lee@donmillssupply.ca,(647) 489-7347,2024-02-23,7500.0
+CUS-0039,Unionville Roasters,Retail & Grocery,Pickering,L1V,Lucas Smith,lucas.smith@unionvilleroas.ca,(647) 296-7333,2023-10-18,7500.0
+CUS-0040,Square One Logistics,Independent Restaurant,Oakville,L6H,Kevin Nguyen,kevin.nguyen@squareonelogis.ca,(647) 517-7421,2023-05-13,15000.0
+CUS-0041,Port Credit Dental,Logistics Warehouse,Vaughan,L4K,Daniel Kim,daniel.kim@portcreditdent.ca,(905) 886-9624,2023-04-06,10000.0
+CUS-0042,Distillery Group,Medical/Dental Clinic,Toronto,M5V,Sofia Singh,sofia.singh@distillerygrou.ca,(905) 549-8967,2023-07-16,5000.0
+CUS-0043,Queen St Logistics,Medical/Dental Clinic,Mississauga,L5B,Emma Hassan,emma.hassan@queenstlogisti.ca,(416) 877-6517,2025-06-16,15000.0
+CUS-0044,Queen St Foods,Cafe & Bakery,Brampton,L6T,Arjun Desai,arjun.desai@queenstfoods.ca,(905) 938-8170,2023-02-14,10000.0
+CUS-0045,Halton Bakery,Logistics Warehouse,North York,M2N,Sofia Macdonald,sofia.macdonald@haltonbakery.ca,(905) 746-4918,2023-11-13,10000.0
+CUS-0046,Eglinton Group,Logistics Warehouse,Pickering,L1V,Omar Macdonald,omar.macdonald@eglintongroup.ca,(647) 996-7256,2024-05-29,15000.0
+CUS-0047,Rouge Market,Catering & Events,Markham,L3R,Nadia Nguyen,nadia.nguyen@rougemarket.ca,(647) 253-8873,2025-06-14,7500.0
+CUS-0048,Junction Physio,Catering & Events,Ajax,L1S,Ethan Tremblay,ethan.tremblay@junctionphysio.ca,(647) 285-3626,2023-10-07,10000.0
+CUS-0049,Distillery Logistics,Independent Restaurant,Richmond Hill,L4C,Wei Macdonald,wei.macdonald@distillerylogi.ca,(647) 227-7797,2023-02-24,10000.0
+CUS-0050,Dundas Foods,Medical/Dental Clinic,Mississauga,L5B,Wei Patel,wei.patel@dundasfoods.ca,(647) 301-6493,2025-03-21,5000.0
+CUS-0051,Queen St Roasters,Catering & Events,Vaughan,L4K,Fatima Nguyen,fatima.nguyen@queenstroaster.ca,(437) 659-1086,2025-07-16,2500.0
+CUS-0052,Harbourfront Kitchen,Catering & Events,Markham,L3R,Priya Wong,,(437) 313-5720,2023-09-01,7500.0
+CUS-0053,Lakeshore Roasters,Corporate Office,Markham,L3R,Marcus Desai,marcus.desai@lakeshoreroast.ca,(437) 264-2816,2025-05-06,10000.0
+CUS-0054,Bayview Express,Retail & Grocery,Toronto,M5V,Ethan Martin,ethan.martin@bayviewexpress.ca,(905) 935-3352,2023-10-26,10000.0
+CUS-0055,Harbourfront Group,Logistics Warehouse,Markham,L3R,Sarah Singh,sarah.singh@harbourfrontgr.ca,(416) 736-6908,2023-03-11,15000.0
+CUS-0056,Junction Supply,Logistics Warehouse,Scarborough,M1P,Liam Campbell,liam.campbell@junctionsupply.ca,(437) 244-7338,2024-01-18,7500.0
+CUS-0057,Halton Dental,Cafe & Bakery,Oakville,L6H,Grace Tremblay,grace.tremblay@haltondental.ca,(647) 336-1726,2023-12-27,15000.0
+CUS-0058,Peel Market,Corporate Office,Pickering,L1V,Samir Silva,samir.silva@peelmarket.ca,(905) 338-2033,2025-01-03,10000.0
+CUS-0059,King West Pharmacy,Independent Restaurant,Markham,L3R,Mei Chen,mei.chen@kingwestpharma.ca,(647) 517-9444,2024-02-12,15000.0
+CUS-0060,Liberty Kitchen,Catering & Events,Toronto,M5V,Marcus Kowalski,marcus.kowalski@libertykitchen.ca,(647) 565-1783,2025-06-05,7500.0
+CUS-0061,Yonge Physio,Corporate Office,Oakville,L6H,Daniel Macdonald,daniel.macdonald@yongephysio.ca,(437) 547-4060,2024-05-23,10000.0
+CUS-0062,Halton Supply,Catering & Events,Vaughan,L4K,Noah Bhatia,noah.bhatia@haltonsupply.ca,(416) 640-3956,2024-07-12,7500.0
+CUS-0063,Yorkville Holdings,Medical/Dental Clinic,Pickering,L1V,Sofia Macdonald,sofia.macdonald@yorkvilleholdi.ca,(437) 370-8272,2023-12-26,10000.0
+CUS-0064,King West Group,Corporate Office,Etobicoke,M9C,Mateo Chen,mateo.chen@kingwestgroup.ca,(416) 887-7655,2024-01-08,15000.0
+CUS-0065,Square One Market,Cafe & Bakery,Toronto,M5V,Nadia Macdonald,nadia.macdonald@squareonemarke.ca,(416) 329-2101,2023-08-30,7500.0
+CUS-0066,Halton Foods,Independent Restaurant,Etobicoke,M9C,Nadia Nguyen,nadia.nguyen@haltonfoods.ca,(437) 579-7095,2024-03-30,2500.0
+CUS-0067,High Park Logistics,Medical/Dental Clinic,Scarborough,M1P,Daniel Kim,daniel.kim@highparklogist.ca,(647) 455-2858,2023-01-27,5000.0
+CUS-0068,Liberty Supply,Logistics Warehouse,Richmond Hill,L4C,Emma Al-Mansoor,emma.al-mansoor@libertysupply.ca,(647) 920-8311,2023-08-08,15000.0
+CUS-0069,Bloor Medical,Independent Restaurant,Markham,L3R,Priya Smith,,(437) 376-8292,2023-03-31,7500.0
+CUS-0070,Unionville Group,Independent Restaurant,Ajax,L1S,Hannah Wong,hannah.wong@unionvillegrou.ca,(647) 507-3580,2024-12-29,5000.0
+CUS-0071,Dundas Medical,Medical/Dental Clinic,Toronto,M5V,Hannah Martin,hannah.martin@dundasmedical.ca,(647) 678-3126,2024-09-18,2500.0
+CUS-0072,Yorkville Pharmacy,Retail & Grocery,Richmond Hill,L4C,Grace Silva,grace.silva@yorkvillepharm.ca,(437) 987-7708,2025-04-23,15000.0
+CUS-0073,Peel Dental,Corporate Office,North York,M2N,Elena Hassan,elena.hassan@peeldental.ca,(647) 331-3981,2025-02-25,5000.0
+CUS-0074,Rouge Supply,Catering & Events,Toronto,M5V,Emma Hassan,emma.hassan@rougesupply.ca,(905) 511-3697,2023-06-15,7500.0
+CUS-0075,Port Credit Bakery,Logistics Warehouse,Oakville,L6H,Sofia Smith,sofia.smith@portcreditbake.ca,(647) 401-5496,2023-05-09,7500.0
+CUS-0076,Yorkville Supply,Cafe & Bakery,Pickering,L1V,Kevin Martin,kevin.martin@yorkvillesuppl.ca,(905) 375-6531,2025-05-12,15000.0
+CUS-0077,King West Bistro,Independent Restaurant,Mississauga,L5B,Marcus Martin,marcus.martin@kingwestbistro.ca,(647) 866-4453,2025-02-24,15000.0
+CUS-0078,Rouge Bistro,Retail & Grocery,North York,M2N,Hannah Rossi,hannah.rossi@rougebistro.ca,(647) 694-5012,2025-04-04,10000.0
+CUS-0079,Bloor Grill,Retail & Grocery,Mississauga,L5B,Olivia Singh,olivia.singh@bloorgrill.ca,(437) 625-8933,2024-04-20,5000.0
+CUS-0080,Peel Logistics,Catering & Events,Oakville,L6H,Samir Kim,samir.kim@peellogistics.ca,(647) 608-3142,2025-02-17,7500.0
+CUS-0081,Lakeshore Holdings,Corporate Office,Markham,L3R,Emma Al-Mansoor,emma.al-mansoor@lakeshoreholdi.ca,(437) 453-3308,2023-04-10,2500.0
+CUS-0082,Bloor Foods,Corporate Office,Etobicoke,M9C,Wei Singh,wei.singh@bloorfoods.ca,(647) 791-6123,2023-07-14,5000.0
+CUS-0083,Don Mills Medical,Corporate Office,Vaughan,L4K,Liam Smith,liam.smith@donmillsmedica.ca,(437) 717-8491,2025-09-16,5000.0
+CUS-0084,Bayview Medical,Logistics Warehouse,Vaughan,L4K,Liam Tremblay,liam.tremblay@bayviewmedical.ca,(437) 337-5333,2025-01-14,7500.0
+CUS-0085,Credit Valley Group,Corporate Office,Toronto,M5V,Olivia Martin,olivia.martin@creditvalleygr.ca,(905) 571-5728,2023-03-17,10000.0
+CUS-0086,Distillery Grill,Medical/Dental Clinic,Scarborough,M1P,Nadia Desai,,(416) 331-2584,2024-02-08,7500.0
+CUS-0087,Peel Express,Catering & Events,Oakville,L6H,Priya Kowalski,priya.kowalski@peelexpress.ca,(437) 712-1659,2023-02-16,2500.0
+CUS-0088,Queen St Holdings,Logistics Warehouse,North York,M2N,Omar Nguyen,omar.nguyen@queenstholding.ca,(905) 535-6218,2023-06-16,10000.0
+CUS-0089,Bayview Pharmacy,Medical/Dental Clinic,Etobicoke,M9C,Ethan Hassan,ethan.hassan@bayviewpharmac.ca,(437) 925-5911,2024-05-01,2500.0
+CUS-0090,Halton Holdings,Independent Restaurant,Pickering,L1V,Sarah Martin,sarah.martin@haltonholdings.ca,(647) 942-1436,2024-09-03,10000.0
+CUS-0091,Yonge Bakery,Independent Restaurant,Ajax,L1S,Kevin Silva,kevin.silva@yongebakery.ca,(905) 736-7229,2023-06-01,5000.0
+CUS-0092,King West Physio,Independent Restaurant,Markham,L3R,Omar Kim,omar.kim@kingwestphysio.ca,(437) 355-7765,2024-12-08,5000.0
+CUS-0093,Square One Roasters,Cafe & Bakery,Ajax,L1S,Ethan Kowalski,ethan.kowalski@squareoneroast.ca,(647) 878-8837,2024-06-22,10000.0
+CUS-0094,Don Mills Express,Logistics Warehouse,Oakville,L6H,Chloe Al-Mansoor,chloe.al-mansoor@donmillsexpres.ca,(437) 396-5038,2023-10-13,15000.0
+CUS-0095,Bloor Bakery,Catering & Events,Vaughan,L4K,Sofia Kowalski,sofia.kowalski@bloorbakery.ca,(437) 524-8861,2023-12-24,15000.0
+CUS-0096,Square One Kitchen,Independent Restaurant,Vaughan,L4K,Kevin Wong,kevin.wong@squareonekitch.ca,(437) 604-6654,2025-09-04,5000.0
+CUS-0097,Bloor Roasters,Retail & Grocery,Vaughan,L4K,Noah Lee,noah.lee@bloorroasters.ca,(437) 871-5201,2025-02-04,10000.0
+CUS-0098,Eglinton Catering,Medical/Dental Clinic,Scarborough,M1P,Hannah Al-Mansoor,hannah.al-mansoor@eglintoncateri.ca,(905) 311-4920,2023-09-06,2500.0
+CUS-0099,Unionville Supply,Retail & Grocery,Markham,L3R,Wei Chen,wei.chen@unionvillesupp.ca,(416) 623-6411,2025-01-04,10000.0
+CUS-0100,Lakeshore Logistics,Logistics Warehouse,Toronto,M5V,Arjun Bhatia,arjun.bhatia@lakeshorelogis.ca,(437) 688-4267,2025-02-13,7500.0
+CUS-0101,Peel Pharmacy,Independent Restaurant,Pickering,L1V,Noah Martin,noah.martin@peelpharmacy.ca,(905) 747-1611,2025-07-24,5000.0
+CUS-0102,King West Foods,Cafe & Bakery,North York,M2N,Grace Rossi,grace.rossi@kingwestfoods.ca,(416) 209-5888,2024-08-04,15000.0
+CUS-0103,Thornhill Express,Corporate Office,Scarborough,M1P,Priya Hassan,,(437) 479-4159,2025-04-08,2500.0
+CUS-0104,Square One Grill,Medical/Dental Clinic,Pickering,L1V,Samir Singh,samir.singh@squareonegrill.ca,(416) 954-6523,2025-03-20,7500.0
+CUS-0105,Spadina Foods,Logistics Warehouse,Richmond Hill,L4C,Lucas Smith,lucas.smith@spadinafoods.ca,(437) 885-2562,2023-07-09,5000.0
+CUS-0106,Liberty Holdings,Independent Restaurant,Markham,L3R,Mateo Campbell,mateo.campbell@libertyholding.ca,(905) 657-5374,2025-09-03,7500.0
+CUS-0107,Bloor Bistro,Retail & Grocery,Vaughan,L4K,Chloe Brown,chloe.brown@bloorbistro.ca,(416) 883-2936,2024-04-21,7500.0
+CUS-0108,Port Credit Pharmacy,Independent Restaurant,Ajax,L1S,Marcus Rossi,marcus.rossi@portcreditphar.ca,(647) 829-4618,2023-08-13,5000.0
+CUS-0109,Liberty Logistics,Retail & Grocery,North York,M2N,Nadia Lee,nadia.lee@libertylogisti.ca,(437) 918-9998,2025-07-23,10000.0
+CUS-0110,Junction Catering,Retail & Grocery,Markham,L3R,Nadia Smith,nadia.smith@junctioncateri.ca,(437) 740-6927,2023-03-21,15000.0
+CUS-0111,Eglinton Express,Cafe & Bakery,Brampton,L6T,Lucas Hassan,lucas.hassan@eglintonexpres.ca,(437) 319-4365,2025-01-04,15000.0
+CUS-0112,Liberty Dental,Corporate Office,Scarborough,M1P,Olivia Macdonald,olivia.macdonald@libertydental.ca,(905) 725-7806,2024-04-12,15000.0
+CUS-0113,King West Express,Retail & Grocery,North York,M2N,Sofia Patel,sofia.patel@kingwestexpres.ca,(437) 460-1049,2025-02-02,5000.0
+CUS-0114,High Park Dental,Corporate Office,Toronto,M5V,Chloe Smith,chloe.smith@highparkdental.ca,(416) 270-8734,2023-02-02,7500.0
+CUS-0115,Don Mills Foods,Independent Restaurant,Richmond Hill,L4C,Elena Wong,elena.wong@donmillsfoods.ca,(905) 869-6697,2023-05-02,5000.0
+CUS-0116,Junction Foods,Cafe & Bakery,Scarborough,M1P,Grace Brown,grace.brown@junctionfoods.ca,(416) 974-1372,2023-11-02,10000.0
+CUS-0117,Unionville Express,Logistics Warehouse,Richmond Hill,L4C,Daniel Brown,daniel.brown@unionvilleexpr.ca,(905) 671-6671,2023-06-08,7500.0
+CUS-0118,Eglinton Physio,Catering & Events,Toronto,M5V,Elena Bhatia,elena.bhatia@eglintonphysio.ca,(416) 446-4376,2023-03-10,2500.0
+CUS-0119,Bayview Roasters,Logistics Warehouse,North York,M2N,Elena Chen,elena.chen@bayviewroaster.ca,(905) 958-1724,2024-02-16,10000.0
+CUS-0120,Dundas Express,Catering & Events,Markham,L3R,Olivia Nguyen,,(647) 439-6224,2024-08-14,15000.0
+CUS-0121,Unionville Holdings,Medical/Dental Clinic,Markham,L3R,Priya Hassan,priya.hassan@unionvillehold.ca,(905) 623-5923,2023-10-09,2500.0
+CUS-0122,Junction Market,Retail & Grocery,Pickering,L1V,Sarah Wong,sarah.wong@junctionmarket.ca,(437) 248-6642,2025-08-22,10000.0
+CUS-0123,Distillery Holdings,Corporate Office,Ajax,L1S,Sarah Nguyen,sarah.nguyen@distilleryhold.ca,(647) 585-4012,2025-02-11,15000.0
+CUS-0124,Liberty Bakery,Medical/Dental Clinic,Markham,L3R,Samir Nguyen,samir.nguyen@libertybakery.ca,(437) 259-7761,2025-09-18,10000.0
+CUS-0125,Dundas Kitchen,Medical/Dental Clinic,Markham,L3R,Marcus Smith,marcus.smith@dundaskitchen.ca,(437) 579-2514,2024-07-02,5000.0
+CUS-0126,King West Kitchen,Retail & Grocery,Richmond Hill,L4C,Nadia Desai,nadia.desai@kingwestkitche.ca,(416) 274-4082,2025-04-03,15000.0
+CUS-0127,Square One Express,Corporate Office,Markham,L3R,Mei Kim,mei.kim@squareoneexpre.ca,(647) 215-4470,2025-08-17,5000.0
+CUS-0128,Square One Physio,Catering & Events,Ajax,L1S,Fatima Brown,fatima.brown@squareonephysi.ca,(905) 606-4921,2024-07-19,7500.0
+CUS-0129,Thornhill Group,Medical/Dental Clinic,Vaughan,L4K,Chloe Hassan,chloe.hassan@thornhillgroup.ca,(437) 677-2615,2025-04-02,10000.0
+CUS-0130,Peel Catering,Medical/Dental Clinic,Oakville,L6H,Sarah Chen,sarah.chen@peelcatering.ca,(905) 959-3390,2023-01-17,7500.0
+CUS-0131,Junction Cafe,Cafe & Bakery,Vaughan,L4K,Mei Kim,mei.kim@junctioncafe.ca,(905) 588-5026,2024-05-26,15000.0
+CUS-0132,Thornhill Holdings,Catering & Events,Vaughan,L4K,Fatima Silva,fatima.silva@thornhillholdi.ca,(437) 372-6770,2023-06-23,5000.0
+CUS-0133,Liberty Market,Retail & Grocery,Scarborough,M1P,Olivia Hassan,olivia.hassan@libertymarket.ca,(416) 276-1794,2025-02-21,2500.0
+CUS-0134,Rouge Logistics,Cafe & Bakery,Pickering,L1V,Noah Nguyen,noah.nguyen@rougelogistics.ca,(416) 423-9285,2024-04-11,7500.0
+CUS-0135,King West Medical,Corporate Office,Pickering,L1V,Liam Patel,liam.patel@kingwestmedica.ca,(437) 212-1274,2024-06-26,7500.0
+CUS-0136,Junction Pharmacy,Logistics Warehouse,Toronto,M5V,Samir Bhatia,samir.bhatia@junctionpharma.ca,(905) 309-2578,2024-06-20,5000.0
+CUS-0137,Dundas Catering,Logistics Warehouse,Etobicoke,M9C,Mateo Lee,,(647) 606-2294,2024-01-18,10000.0
+CUS-0138,Bloor Dental,Catering & Events,Pickering,L1V,Marcus Chen,marcus.chen@bloordental.ca,(416) 615-7213,2024-01-22,15000.0
+CUS-0139,Liberty Roasters,Independent Restaurant,Pickering,L1V,Samir Singh,samir.singh@libertyroaster.ca,(416) 711-8109,2024-10-22,7500.0
+CUS-0140,High Park Physio,Independent Restaurant,Scarborough,M1P,Wei Kowalski,wei.kowalski@highparkphysio.ca,(437) 477-1762,2025-08-04,2500.0
+CUS-0141,Unionville Kitchen,Logistics Warehouse,Scarborough,M1P,Elena Chen,elena.chen@unionvillekitc.ca,(905) 522-1256,2025-09-11,5000.0
+CUS-0142,Port Credit Foods,Medical/Dental Clinic,Mississauga,L5B,Arjun Martin,arjun.martin@portcreditfood.ca,(905) 780-7375,2024-11-24,15000.0
+CUS-0143,Peel Foods,Cafe & Bakery,Ajax,L1S,Samir Smith,samir.smith@peelfoods.ca,(647) 254-2600,2024-03-23,5000.0
+CUS-0144,Bayview Foods,Independent Restaurant,Oakville,L6H,Marcus Al-Mansoor,marcus.al-mansoor@bayviewfoods.ca,(437) 702-4737,2023-12-31,15000.0
+CUS-0145,Dundas Dental,Medical/Dental Clinic,Mississauga,L5B,Priya Campbell,priya.campbell@dundasdental.ca,(905) 957-7383,2023-11-21,7500.0
+CUS-0146,Lakeshore Dental,Medical/Dental Clinic,Toronto,M5V,Omar Lee,omar.lee@lakeshoredenta.ca,(647) 304-3170,2023-03-31,5000.0
+CUS-0147,Rouge Grill,Logistics Warehouse,Scarborough,M1P,Ethan Bhatia,ethan.bhatia@rougegrill.ca,(416) 226-2468,2023-12-29,15000.0
+CUS-0148,Bloor Cafe,Catering & Events,Richmond Hill,L4C,Noah Wong,noah.wong@bloorcafe.ca,(905) 785-9537,2023-06-23,10000.0
+CUS-0149,Spadina Logistics,Medical/Dental Clinic,Vaughan,L4K,Mateo Silva,mateo.silva@spadinalogisti.ca,(905) 264-3739,2024-03-21,7500.0
+CUS-0150,Rouge Pharmacy,Catering & Events,North York,M2N,Noah Lee,noah.lee@rougepharmacy.ca,(647) 452-9123,2024-08-31,15000.0
+CUS-0151,Eglinton Grill,Cafe & Bakery,Mississauga,L5B,Sofia Patel,sofia.patel@eglintongrill.ca,(437) 540-7224,2025-04-03,7500.0
+CUS-0152,Don Mills Holdings,Catering & Events,Richmond Hill,L4C,Marcus Desai,marcus.desai@donmillsholdin.ca,(905) 507-6253,2024-09-09,5000.0
+CUS-0153,Square One Medical,Catering & Events,Etobicoke,M9C,Wei Kim,wei.kim@squareonemedic.ca,(437) 487-7437,2024-01-09,2500.0
+CUS-0154,Spadina Express,Retail & Grocery,Toronto,M5V,Omar Kowalski,,(437) 498-2133,2025-04-18,10000.0
+CUS-0155,Unionville Medical,Retail & Grocery,Brampton,L6T,Sofia Brown,sofia.brown@unionvillemedi.ca,(647) 874-3525,2025-01-02,10000.0
+CUS-0156,Credit Valley Dental,Logistics Warehouse,North York,M2N,Fatima Martin,fatima.martin@creditvalleyde.ca,(437) 747-9300,2025-08-03,10000.0
+CUS-0157,Junction Roasters,Retail & Grocery,Oakville,L6H,Hannah Desai,hannah.desai@junctionroaste.ca,(416) 311-5067,2024-11-04,7500.0
+CUS-0158,Spadina Roasters,Retail & Grocery,Etobicoke,M9C,Elena Campbell,elena.campbell@spadinaroaster.ca,(647) 640-2735,2023-01-11,2500.0
+CUS-0159,Distillery Supply,Logistics Warehouse,Scarborough,M1P,Samir Martin,samir.martin@distillerysupp.ca,(905) 656-7129,2024-02-05,10000.0
+CUS-0160,Queen St Group,Corporate Office,Toronto,M5V,Emma Rossi,emma.rossi@queenstgroup.ca,(437) 287-2901,2025-05-01,5000.0
+CUS-0161,Peel Grill,Logistics Warehouse,Markham,L3R,Fatima Lee,fatima.lee@peelgrill.ca,(437) 299-8178,2025-01-09,10000.0
+CUS-0162,Port Credit Physio,Catering & Events,Toronto,M5V,Lucas Tremblay,lucas.tremblay@portcreditphys.ca,(905) 958-4996,2024-06-12,5000.0
+CUS-0163,Thornhill Market,Retail & Grocery,Brampton,L6T,Elena Bhatia,elena.bhatia@thornhillmarke.ca,(437) 229-4232,2024-04-05,15000.0
+CUS-0164,Rouge Foods,Retail & Grocery,Toronto,M5V,Mei Kowalski,mei.kowalski@rougefoods.ca,(647) 970-2025,2024-08-14,2500.0
+CUS-0165,Lakeshore Kitchen,Catering & Events,Pickering,L1V,Fatima Hassan,fatima.hassan@lakeshorekitch.ca,(647) 811-7367,2024-09-17,10000.0
+CUS-0166,Halton Group,Logistics Warehouse,North York,M2N,Arjun Rossi,arjun.rossi@haltongroup.ca,(416) 888-3194,2023-11-17,2500.0
+CUS-0167,Dundas Pharmacy,Cafe & Bakery,Mississauga,L5B,Chloe Nguyen,chloe.nguyen@dundaspharmacy.ca,(437) 628-3258,2024-08-11,10000.0
+CUS-0168,Liberty Express,Retail & Grocery,Ajax,L1S,Arjun Wong,arjun.wong@libertyexpress.ca,(905) 701-5732,2023-05-24,5000.0
+CUS-0169,Halton Bistro,Cafe & Bakery,North York,M2N,Mei Campbell,mei.campbell@haltonbistro.ca,(437) 618-9056,2024-03-01,10000.0
+CUS-0170,Yorkville Bistro,Medical/Dental Clinic,Markham,L3R,Olivia Al-Mansoor,olivia.al-mansoor@yorkvillebistr.ca,(905) 750-5729,2023-06-22,10000.0
+CUS-0171,High Park Medical,Logistics Warehouse,Scarborough,M1P,Emma Martin,,(416) 474-9898,2025-04-23,7500.0
+CUS-0172,Rouge Physio,Catering & Events,Ajax,L1S,Marcus Brown,marcus.brown@rougephysio.ca,(647) 233-8368,2023-09-27,7500.0
+CUS-0173,Yorkville Grill,Catering & Events,Mississauga,L5B,Wei Kowalski,wei.kowalski@yorkvillegrill.ca,(647) 927-8015,2023-06-19,15000.0
+CUS-0174,Queen St Catering,Catering & Events,Markham,L3R,Olivia Martin,olivia.martin@queenstcaterin.ca,(647) 745-5605,2024-09-03,15000.0
+CUS-0175,Spadina Holdings,Medical/Dental Clinic,Ajax,L1S,Sofia Martin,sofia.martin@spadinaholding.ca,(647) 726-2560,2023-05-19,10000.0
+CUS-0176,Thornhill Logistics,Catering & Events,Ajax,L1S,Priya Brown,priya.brown@thornhilllogis.ca,(905) 928-6277,2025-04-28,5000.0
+CUS-0177,Unionville Foods,Cafe & Bakery,North York,M2N,Kevin Al-Mansoor,kevin.al-mansoor@unionvillefood.ca,(437) 584-8405,2023-03-19,2500.0
+CUS-0178,Credit Valley Supply,Medical/Dental Clinic,Ajax,L1S,Samir Lee,samir.lee@creditvalleysu.ca,(437) 699-6362,2024-08-18,2500.0
+CUS-0179,Square One Dental,Corporate Office,Ajax,L1S,Marcus Lee,marcus.lee@squareonedenta.ca,(416) 747-7516,2023-08-12,10000.0
+CUS-0180,Eglinton Medical,Medical/Dental Clinic,Vaughan,L4K,Sofia Kim,sofia.kim@eglintonmedica.ca,(905) 779-8951,2025-03-18,7500.0
+CUS-0181,Unionville Roasters #2,Retail & Grocery,Mississauga,L5B,Omar Patel,omar.patel@unionvilleroas.ca,(416) 361-8230,2024-04-12,2500.0
+CUS-0182,Rouge Catering #4,Medical/Dental Clinic,Pickering,L1V,Arjun Al-Mansoor,arjun.al-mansoor@rougecatering4.ca,(416) 870-6905,2023-09-14,2500.0
+CUS-0183,Halton Market #2,Retail & Grocery,Richmond Hill,L4C,Sofia Brown,sofia.brown@haltonmarket2.ca,(437) 871-2494,2024-12-21,2500.0
+CUS-0184,Harbourfront Catering #9,Cafe & Bakery,Mississauga,L5B,Kevin Brown,kevin.brown@harbourfrontca.ca,(437) 209-1132,2024-12-13,7500.0
+CUS-0185,Lakeshore Cafe #4,Independent Restaurant,North York,M2N,Wei Campbell,wei.campbell@lakeshorecafe4.ca,(416) 948-2678,2023-04-16,7500.0
+CUS-0186,Halton Pharmacy #4,Catering & Events,Richmond Hill,L4C,Priya Nguyen,priya.nguyen@haltonpharmacy.ca,(416) 743-1138,2024-09-16,5000.0
+CUS-0187,Don Mills Group #5,Retail & Grocery,Pickering,L1V,Priya Bhatia,priya.bhatia@donmillsgroup5.ca,(437) 422-2420,2025-07-07,2500.0
+CUS-0188,Queen St Physio #8,Corporate Office,Oakville,L6H,Lucas Nguyen,,(905) 483-2380,2023-09-12,15000.0
+CUS-0189,Bayview Pharmacy #2,Medical/Dental Clinic,Pickering,L1V,Mei Hassan,mei.hassan@bayviewpharmac.ca,(905) 965-7418,2023-10-30,2500.0
+CUS-0190,Dundas Medical #8,Cafe & Bakery,Mississauga,L5B,Fatima Desai,fatima.desai@dundasmedical8.ca,(416) 740-1197,2024-01-05,7500.0
+CUS-0191,Queen St Foods #8,Logistics Warehouse,Oakville,L6H,Elena Singh,elena.singh@queenstfoods8.ca,(437) 988-2195,2023-01-18,15000.0
+CUS-0192,Yorkville Bistro #6,Independent Restaurant,Markham,L3R,Olivia Campbell,olivia.campbell@yorkvillebistr.ca,(647) 843-9209,2025-02-24,10000.0
+CUS-0193,Rouge Foods #3,Logistics Warehouse,Pickering,L1V,Hannah Desai,hannah.desai@rougefoods3.ca,(905) 484-2369,2023-11-14,2500.0
+CUS-0194,Distillery Catering #4,Medical/Dental Clinic,Scarborough,M1P,Daniel Martin,daniel.martin@distillerycate.ca,(416) 517-8167,2025-01-17,5000.0
+CUS-0195,King West Bakery #3,Independent Restaurant,Richmond Hill,L4C,Omar Desai,omar.desai@kingwestbakery.ca,(416) 516-3877,2023-05-03,2500.0
+CUS-0196,Port Credit Logistics #2,Corporate Office,Brampton,L6T,Chloe Hassan,chloe.hassan@portcreditlogi.ca,(647) 370-7092,2023-05-10,7500.0
+CUS-0197,Square One Physio #2,Catering & Events,Oakville,L6H,Sarah Al-Mansoor,sarah.al-mansoor@squareonephysi.ca,(416) 469-2262,2024-05-23,10000.0
+CUS-0198,Distillery Group #2,Catering & Events,North York,M2N,Kevin Singh,kevin.singh@distillerygrou.ca,(647) 361-5179,2025-03-02,2500.0
+CUS-0199,High Park Physio #5,Logistics Warehouse,Ajax,L1S,Liam Chen,liam.chen@highparkphysio.ca,(416) 450-1753,2024-04-28,7500.0
+CUS-0200,Credit Valley Logistics #4,Logistics Warehouse,Toronto,M5V,Samir Bhatia,samir.bhatia@creditvalleylo.ca,(905) 529-5067,2024-03-02,7500.0
+CUS-0201,Yonge Dental #7,Logistics Warehouse,Mississauga,L5B,Elena Chen,elena.chen@yongedental7.ca,(905) 428-9450,2023-02-17,10000.0
+CUS-0202,Yorkville Grill #6,Medical/Dental Clinic,Vaughan,L4K,Noah Wong,noah.wong@yorkvillegrill.ca,(437) 208-7044,2023-07-25,7500.0
+CUS-0203,High Park Pharmacy #5,Medical/Dental Clinic,North York,M2N,Kevin Silva,kevin.silva@highparkpharma.ca,(905) 950-9954,2025-02-17,5000.0
+CUS-0204,Queen St Bistro #8,Cafe & Bakery,Toronto,M5V,Hannah Lee,hannah.lee@queenstbistro8.ca,(416) 543-1023,2025-02-16,10000.0
+CUS-0205,Square One Pharmacy #3,Logistics Warehouse,Markham,L3R,Wei Bhatia,,(437) 261-3332,2024-12-29,7500.0
+CUS-0206,Yorkville Roasters #5,Corporate Office,Scarborough,M1P,Samir Lee,samir.lee@yorkvilleroast.ca,(437) 965-2391,2024-08-17,2500.0
+CUS-0207,Distillery Logistics #8,Logistics Warehouse,Mississauga,L5B,Kevin Chen,kevin.chen@distillerylogi.ca,(437) 878-3141,2023-08-31,7500.0
+CUS-0208,Yonge Holdings #8,Catering & Events,Ajax,L1S,Grace Kim,grace.kim@yongeholdings8.ca,(647) 663-5455,2023-08-28,2500.0
+CUS-0209,Eglinton Logistics #3,Independent Restaurant,Brampton,L6T,Arjun Macdonald,arjun.macdonald@eglintonlogist.ca,(437) 521-7660,2023-05-04,15000.0
+CUS-0210,Halton Catering #9,Corporate Office,Vaughan,L4K,Mateo Tremblay,mateo.tremblay@haltoncatering.ca,(416) 361-5984,2025-04-26,15000.0
+CUS-0211,King West Catering #7,Independent Restaurant,Brampton,L6T,Samir Brown,samir.brown@kingwestcateri.ca,(647) 605-9412,2023-02-20,7500.0
+CUS-0212,Yonge Market #2,Catering & Events,Richmond Hill,L4C,Omar Wong,omar.wong@yongemarket2.ca,(905) 296-8570,2023-04-15,5000.0
+CUS-0213,Lakeshore Bistro #2,Cafe & Bakery,Markham,L3R,Mei Campbell,mei.campbell@lakeshorebistr.ca,(647) 902-2376,2024-08-19,15000.0
+CUS-0214,Yonge Dental #2,Cafe & Bakery,Mississauga,L5B,Marcus Macdonald,marcus.macdonald@yongedental2.ca,(905) 294-6432,2023-05-06,2500.0
+CUS-0215,Don Mills Roasters #4,Corporate Office,Etobicoke,M9C,Grace Campbell,grace.campbell@donmillsroaste.ca,(437) 230-7270,2024-11-30,10000.0
+CUS-0216,Spadina Group #5,Medical/Dental Clinic,Brampton,L6T,Mateo Macdonald,mateo.macdonald@spadinagroup5.ca,(905) 235-5026,2024-10-24,7500.0
+CUS-0217,Liberty Cafe #9,Independent Restaurant,Toronto,M5V,Mateo Campbell,mateo.campbell@libertycafe9.ca,(905) 629-4267,2024-10-20,15000.0
+CUS-0218,Dundas Express #2,Catering & Events,Richmond Hill,L4C,Samir Lee,samir.lee@dundasexpress2.ca,(437) 757-8940,2023-12-19,15000.0
+CUS-0219,Distillery Holdings #8,Cafe & Bakery,Vaughan,L4K,Liam Kim,liam.kim@distilleryhold.ca,(905) 230-5602,2023-03-01,10000.0
+CUS-0220,Distillery Group #5,Independent Restaurant,Brampton,L6T,Wei Brown,wei.brown@distillerygrou.ca,(647) 746-1916,2025-02-21,5000.0
+CUS-0221,High Park Foods #7,Cafe & Bakery,Brampton,L6T,Wei Martin,wei.martin@highparkfoods7.ca,(647) 955-6878,2025-07-24,15000.0
+CUS-0222,Harbourfront Group #4,Cafe & Bakery,Etobicoke,M9C,Fatima Wong,,(647) 379-9035,2023-02-08,2500.0
+CUS-0223,King West Bakery #5,Logistics Warehouse,Toronto,M5V,Fatima Patel,fatima.patel@kingwestbakery.ca,(647) 828-4300,2025-04-05,5000.0
+CUS-0224,Peel Market #7,Independent Restaurant,Toronto,M5V,Priya Martin,priya.martin@peelmarket7.ca,(905) 992-2817,2025-05-16,15000.0
+CUS-0225,Halton Dental #7,Retail & Grocery,Ajax,L1S,Daniel Martin,daniel.martin@haltondental7.ca,(416) 544-5944,2023-11-27,5000.0
+CUS-0226,Spadina Cafe #9,Medical/Dental Clinic,Pickering,L1V,Arjun Wong,arjun.wong@spadinacafe9.ca,(647) 428-3872,2024-01-23,7500.0
+CUS-0227,Square One Pharmacy #4,Retail & Grocery,Brampton,L6T,Liam Martin,liam.martin@squareonepharm.ca,(437) 989-1530,2023-07-06,15000.0
+CUS-0228,Peel Bakery #3,Cafe & Bakery,North York,M2N,Lucas Smith,lucas.smith@peelbakery3.ca,(905) 555-6234,2023-06-21,2500.0
+CUS-0229,Port Credit Holdings #9,Medical/Dental Clinic,Toronto,M5V,Mei Brown,mei.brown@portcredithold.ca,(416) 558-5205,2025-03-16,2500.0
+CUS-0230,Square One Bistro #2,Corporate Office,Richmond Hill,L4C,Grace Bhatia,grace.bhatia@squareonebistr.ca,(905) 623-9078,2025-06-21,10000.0
+CUS-0231,Halton Express #8,Catering & Events,Mississauga,L5B,Fatima Martin,fatima.martin@haltonexpress8.ca,(905) 366-8393,2023-03-17,2500.0
+CUS-0232,Bloor Bistro #7,Independent Restaurant,Vaughan,L4K,Noah Kim,noah.kim@bloorbistro7.ca,(905) 584-3636,2025-01-19,2500.0
+CUS-0233,Junction Dental #7,Logistics Warehouse,Etobicoke,M9C,Fatima Patel,fatima.patel@junctiondental.ca,(437) 869-3703,2024-09-13,10000.0
+CUS-0234,Spadina Roasters #3,Cafe & Bakery,Oakville,L6H,Mei Bhatia,mei.bhatia@spadinaroaster.ca,(647) 876-5612,2023-11-01,5000.0
+CUS-0235,Lakeshore Roasters #8,Logistics Warehouse,Etobicoke,M9C,Fatima Nguyen,fatima.nguyen@lakeshoreroast.ca,(416) 569-1062,2024-03-13,2500.0
+CUS-0236,Bloor Medical #5,Independent Restaurant,Mississauga,L5B,Mei Singh,mei.singh@bloormedical5.ca,(647) 283-8758,2025-05-14,2500.0
+CUS-0237,Bloor Foods #9,Retail & Grocery,North York,M2N,Mateo Smith,mateo.smith@bloorfoods9.ca,(437) 389-7078,2025-06-25,10000.0
+CUS-0238,Halton Market #9,Medical/Dental Clinic,Toronto,M5V,Omar Macdonald,omar.macdonald@haltonmarket9.ca,(647) 431-5400,2024-07-31,2500.0
+CUS-0239,Queen St Physio #3,Medical/Dental Clinic,Pickering,L1V,Hannah Bhatia,,(905) 766-1999,2025-05-10,10000.0
+CUS-0240,Distillery Cafe #9,Cafe & Bakery,Etobicoke,M9C,Fatima Rossi,fatima.rossi@distillerycafe.ca,(416) 604-1568,2024-05-29,15000.0
+CUS-0241,Distillery Logistics #3,Cafe & Bakery,North York,M2N,Arjun Kowalski,arjun.kowalski@distillerylogi.ca,(905) 329-1699,2024-03-09,2500.0
+CUS-0242,Unionville Cafe #5,Cafe & Bakery,Pickering,L1V,Nadia Al-Mansoor,nadia.al-mansoor@unionvillecafe.ca,(647) 944-2097,2023-03-31,10000.0
+CUS-0243,Junction Foods #7,Logistics Warehouse,Vaughan,L4K,Omar Patel,omar.patel@junctionfoods7.ca,(437) 315-7790,2023-06-03,5000.0
+CUS-0244,High Park Physio #3,Catering & Events,Etobicoke,M9C,Emma Rossi,emma.rossi@highparkphysio.ca,(647) 620-5327,2024-01-28,10000.0
+CUS-0245,High Park Medical #2,Medical/Dental Clinic,Brampton,L6T,Daniel Nguyen,daniel.nguyen@highparkmedica.ca,(437) 239-7484,2025-06-29,7500.0
+CUS-0246,Port Credit Bakery #2,Corporate Office,Ajax,L1S,Mateo Lee,mateo.lee@portcreditbake.ca,(416) 545-5965,2023-11-15,7500.0
+CUS-0247,Liberty Physio #5,Medical/Dental Clinic,Brampton,L6T,Grace Macdonald,grace.macdonald@libertyphysio5.ca,(647) 475-7828,2024-09-11,2500.0
+CUS-0248,Eglinton Grill #5,Retail & Grocery,Richmond Hill,L4C,Fatima Hassan,fatima.hassan@eglintongrill5.ca,(647) 257-9442,2025-03-21,5000.0
+CUS-0249,Yorkville Pharmacy #8,Catering & Events,Brampton,L6T,Ethan Martin,ethan.martin@yorkvillepharm.ca,(416) 377-4158,2025-06-15,5000.0
+CUS-0250,King West Bakery #2,Independent Restaurant,North York,M2N,Chloe Kowalski,chloe.kowalski@kingwestbakery.ca,(647) 577-8605,2024-06-01,10000.0
+CUS-0251,Thornhill Physio #2,Medical/Dental Clinic,Markham,L3R,Fatima Desai,fatima.desai@thornhillphysi.ca,(437) 381-8775,2024-08-23,15000.0
+CUS-0252,Halton Group #4,Retail & Grocery,Vaughan,L4K,Samir Smith,samir.smith@haltongroup4.ca,(647) 228-7333,2023-02-20,5000.0
+CUS-0253,High Park Catering #5,Cafe & Bakery,Pickering,L1V,Elena Kowalski,elena.kowalski@highparkcateri.ca,(647) 867-7709,2024-06-09,2500.0
+CUS-0254,Unionville Bistro #9,Retail & Grocery,Brampton,L6T,Arjun Desai,arjun.desai@unionvillebist.ca,(416) 429-5135,2024-09-14,7500.0
+CUS-0255,Port Credit Kitchen #8,Catering & Events,Richmond Hill,L4C,Chloe Macdonald,chloe.macdonald@portcreditkitc.ca,(647) 423-8646,2023-11-06,15000.0
+CUS-0256,Bayview Foods #3,Logistics Warehouse,Toronto,M5V,Elena Lee,,(647) 505-2771,2024-05-08,2500.0
+CUS-0257,Peel Kitchen #7,Medical/Dental Clinic,Vaughan,L4K,Marcus Rossi,marcus.rossi@peelkitchen7.ca,(905) 353-9475,2025-02-22,5000.0
+CUS-0258,King West Foods #7,Cafe & Bakery,Pickering,L1V,Grace Patel,grace.patel@kingwestfoods7.ca,(437) 502-5250,2025-07-17,10000.0
+CUS-0259,Credit Valley Foods #2,Retail & Grocery,Etobicoke,M9C,Kevin Kowalski,kevin.kowalski@creditvalleyfo.ca,(647) 943-4643,2024-12-03,15000.0
+CUS-0260,Thornhill Medical #7,Medical/Dental Clinic,Scarborough,M1P,Arjun Wong,arjun.wong@thornhillmedic.ca,(905) 500-2599,2024-04-27,5000.0
+CUS-0261,Square One Kitchen #4,Medical/Dental Clinic,Pickering,L1V,Marcus Smith,marcus.smith@squareonekitch.ca,(905) 563-4659,2025-02-01,7500.0
+CUS-0262,Rouge Holdings #7,Logistics Warehouse,Vaughan,L4K,Sofia Macdonald,sofia.macdonald@rougeholdings7.ca,(416) 681-1879,2025-06-06,15000.0
+CUS-0263,High Park Dental #9,Logistics Warehouse,Markham,L3R,Emma Campbell,emma.campbell@highparkdental.ca,(647) 623-1885,2025-06-10,5000.0
+CUS-0264,Queen St Catering #7,Logistics Warehouse,Richmond Hill,L4C,Omar Nguyen,omar.nguyen@queenstcaterin.ca,(647) 932-3954,2025-03-08,2500.0
+CUS-0265,Liberty Holdings #4,Retail & Grocery,Oakville,L6H,Olivia Patel,olivia.patel@libertyholding.ca,(437) 480-4430,2025-02-18,5000.0
+CUS-0266,High Park Market #9,Cafe & Bakery,Mississauga,L5B,Nadia Bhatia,nadia.bhatia@highparkmarket.ca,(437) 613-8029,2025-09-15,10000.0
+CUS-0267,Credit Valley Bistro #2,Cafe & Bakery,Scarborough,M1P,Grace Lee,grace.lee@creditvalleybi.ca,(416) 529-9700,2023-07-15,2500.0
+CUS-0268,Unionville Bistro #5,Retail & Grocery,Markham,L3R,Chloe Rossi,chloe.rossi@unionvillebist.ca,(905) 305-7284,2024-05-30,15000.0
+CUS-0269,Bloor Market #3,Medical/Dental Clinic,Toronto,M5V,Sofia Macdonald,sofia.macdonald@bloormarket3.ca,(647) 644-3192,2023-12-17,10000.0
+CUS-0270,Halton Catering #4,Independent Restaurant,Richmond Hill,L4C,Wei Brown,wei.brown@haltoncatering.ca,(905) 416-1359,2024-08-26,15000.0
+CUS-0271,Spadina Physio #7,Retail & Grocery,Ajax,L1S,Olivia Campbell,olivia.campbell@spadinaphysio7.ca,(647) 989-9761,2024-09-30,2500.0
+CUS-0272,Bayview Roasters #3,Catering & Events,Pickering,L1V,Liam Chen,liam.chen@bayviewroaster.ca,(416) 626-8279,2024-01-25,2500.0
+CUS-0273,Junction Kitchen #9,Cafe & Bakery,Ajax,L1S,Mei Patel,,(647) 630-2654,2024-11-09,15000.0
+CUS-0274,Yonge Logistics #8,Logistics Warehouse,Mississauga,L5B,Grace Desai,grace.desai@yongelogistics.ca,(416) 489-2867,2025-03-14,2500.0
+CUS-0275,Liberty Catering #5,Catering & Events,Vaughan,L4K,Ethan Kowalski,ethan.kowalski@libertycaterin.ca,(647) 920-7713,2023-10-30,5000.0
+CUS-0276,King West Express #9,Retail & Grocery,Markham,L3R,Fatima Kim,fatima.kim@kingwestexpres.ca,(905) 202-1208,2024-11-18,2500.0
+CUS-0277,Lakeshore Medical #4,Catering & Events,Mississauga,L5B,Ethan Smith,ethan.smith@lakeshoremedic.ca,(416) 462-4787,2024-04-12,7500.0
+CUS-0278,Yonge Grill #2,Catering & Events,Mississauga,L5B,Arjun Chen,arjun.chen@yongegrill2.ca,(647) 568-6123,2024-03-12,2500.0
+CUS-0279,Lakeshore Roasters #2,Retail & Grocery,Brampton,L6T,Marcus Singh,marcus.singh@lakeshoreroast.ca,(647) 566-8171,2025-09-05,15000.0
+CUS-0280,Peel Market #3,Corporate Office,Richmond Hill,L4C,Omar Al-Mansoor,omar.al-mansoor@peelmarket3.ca,(437) 906-8835,2025-03-30,10000.0
+CUS-0281,Thornhill Market #3,Retail & Grocery,Brampton,L6T,Grace Chen,grace.chen@thornhillmarke.ca,(905) 306-7816,2025-07-22,15000.0
+CUS-0282,Liberty Grill #4,Corporate Office,Etobicoke,M9C,Chloe Desai,chloe.desai@libertygrill4.ca,(416) 900-3140,2024-05-09,10000.0
+CUS-0283,Lakeshore Cafe #9,Independent Restaurant,Toronto,M5V,Mateo Kim,mateo.kim@lakeshorecafe9.ca,(416) 921-9598,2025-02-24,15000.0
+CUS-0284,Square One Bakery #7,Logistics Warehouse,Scarborough,M1P,Samir Desai,samir.desai@squareonebaker.ca,(416) 643-5072,2024-05-08,7500.0
+CUS-0285,Unionville Foods #4,Logistics Warehouse,Scarborough,M1P,Olivia Patel,olivia.patel@unionvillefood.ca,(905) 717-8688,2025-05-22,10000.0
+CUS-0286,Spadina Dental #9,Cafe & Bakery,Oakville,L6H,Lucas Al-Mansoor,lucas.al-mansoor@spadinadental9.ca,(416) 719-4648,2024-07-17,10000.0
+CUS-0287,Credit Valley Bakery #3,Corporate Office,North York,M2N,Kevin Macdonald,kevin.macdonald@creditvalleyba.ca,(416) 710-8324,2023-11-20,2500.0
+CUS-0288,Liberty Bistro #3,Corporate Office,Richmond Hill,L4C,Olivia Wong,olivia.wong@libertybistro3.ca,(416) 293-5990,2025-06-30,15000.0
+CUS-0289,Junction Catering #9,Medical/Dental Clinic,Oakville,L6H,Olivia Brown,olivia.brown@junctioncateri.ca,(437) 539-8751,2025-01-03,7500.0
+CUS-0290,Port Credit Grill #3,Catering & Events,Mississauga,L5B,Elena Brown,,(416) 549-6818,2025-04-29,7500.0
+CUS-0291,Junction Supply #7,Independent Restaurant,Ajax,L1S,Olivia Singh,olivia.singh@junctionsupply.ca,(437) 343-7704,2023-04-20,7500.0
+CUS-0292,Bayview Catering #5,Catering & Events,Mississauga,L5B,Daniel Kowalski,daniel.kowalski@bayviewcaterin.ca,(437) 395-6536,2023-04-21,10000.0
+CUS-0293,King West Physio #9,Retail & Grocery,North York,M2N,Kevin Hassan,kevin.hassan@kingwestphysio.ca,(905) 710-1071,2024-06-27,2500.0
+CUS-0294,Junction Cafe #9,Catering & Events,Scarborough,M1P,Arjun Martin,arjun.martin@junctioncafe9.ca,(905) 948-3103,2023-04-17,10000.0
+CUS-0295,Unionville Holdings #8,Logistics Warehouse,Richmond Hill,L4C,Samir Brown,samir.brown@unionvillehold.ca,(647) 607-6617,2025-09-20,7500.0
+CUS-0296,Don Mills Logistics #4,Logistics Warehouse,Richmond Hill,L4C,Samir Hassan,samir.hassan@donmillslogist.ca,(647) 918-9975,2025-05-31,7500.0
+CUS-0297,Port Credit Express #5,Cafe & Bakery,Markham,L3R,Nadia Rossi,nadia.rossi@portcreditexpr.ca,(647) 888-3173,2024-12-28,5000.0
+CUS-0298,Distillery Express #7,Independent Restaurant,Ajax,L1S,Chloe Wong,chloe.wong@distilleryexpr.ca,(437) 796-7839,2024-11-21,15000.0
+CUS-0299,Bloor Cafe #2,Independent Restaurant,Scarborough,M1P,Liam Campbell,liam.campbell@bloorcafe2.ca,(905) 254-1927,2023-07-24,7500.0
+CUS-0300,Spadina Pharmacy #6,Catering & Events,Brampton,L6T,Olivia Rossi,olivia.rossi@spadinapharmac.ca,(905) 971-9866,2023-02-03,7500.0
