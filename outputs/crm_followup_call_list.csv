@@ -1,0 +1,148 @@
+priority_rank,customer_id,company_name,business_segment,city,contact_name,phone,email,crm_tier,last_order_date,days_since_last_order,total_orders,lifetime_value,recommended_action
+1,CUS-0222,Harbourfront Group #4,Cafe & Bakery,Etobicoke,Fatima Wong,(647) 379-9035,,At-Risk,2026-08-21,116,13,18933.74,Account Check-In & Reorder Nudge
+2,CUS-0250,King West Bakery #2,Independent Restaurant,North York,Chloe Kowalski,(647) 577-8605,chloe.kowalski@kingwestbakery.ca,At-Risk,2026-09-11,95,14,17367.25,Account Check-In & Reorder Nudge
+3,CUS-0236,Bloor Medical #5,Independent Restaurant,Mississauga,Mei Singh,(647) 283-8758,mei.singh@bloormedical5.ca,At-Risk,2026-09-08,98,14,16748.56,Account Check-In & Reorder Nudge
+4,CUS-0213,Lakeshore Bistro #2,Cafe & Bakery,Markham,Mei Campbell,(647) 902-2376,mei.campbell@lakeshorebistr.ca,At-Risk,2026-08-28,109,14,15918.77,Account Check-In & Reorder Nudge
+5,CUS-0207,Distillery Logistics #8,Logistics Warehouse,Mississauga,Kevin Chen,(437) 878-3141,kevin.chen@distillerylogi.ca,At-Risk,2026-09-08,98,12,14616.9,Account Check-In & Reorder Nudge
+6,CUS-0230,Square One Bistro #2,Corporate Office,Richmond Hill,Grace Bhatia,(905) 623-9078,grace.bhatia@squareonebistr.ca,At-Risk,2026-09-09,97,9,13782.25,Account Check-In & Reorder Nudge
+7,CUS-0206,Yorkville Roasters #5,Corporate Office,Scarborough,Samir Lee,(437) 965-2391,samir.lee@yorkvilleroast.ca,At-Risk,2026-09-13,93,14,13467.05,Account Check-In & Reorder Nudge
+8,CUS-0232,Bloor Bistro #7,Independent Restaurant,Vaughan,Noah Kim,(905) 584-3636,noah.kim@bloorbistro7.ca,At-Risk,2026-09-01,105,12,13184.7,Account Check-In & Reorder Nudge
+9,CUS-0215,Don Mills Roasters #4,Corporate Office,Etobicoke,Grace Campbell,(437) 230-7270,grace.campbell@donmillsroaste.ca,At-Risk,2026-09-03,103,13,12500.58,Account Check-In & Reorder Nudge
+10,CUS-0226,Spadina Cafe #9,Medical/Dental Clinic,Pickering,Arjun Wong,(647) 428-3872,arjun.wong@spadinacafe9.ca,At-Risk,2026-09-09,97,11,12488.83,Account Check-In & Reorder Nudge
+11,CUS-0254,Unionville Bistro #9,Retail & Grocery,Brampton,Arjun Desai,(416) 429-5135,arjun.desai@unionvillebist.ca,At-Risk,2026-09-12,94,13,12423.05,Account Check-In & Reorder Nudge
+12,CUS-0241,Distillery Logistics #3,Cafe & Bakery,North York,Arjun Kowalski,(905) 329-1699,arjun.kowalski@distillerylogi.ca,At-Risk,2026-09-05,101,14,12395.06,Account Check-In & Reorder Nudge
+13,CUS-0248,Eglinton Grill #5,Retail & Grocery,Richmond Hill,Fatima Hassan,(647) 257-9442,fatima.hassan@eglintongrill5.ca,At-Risk,2026-09-05,101,13,12278.53,Account Check-In & Reorder Nudge
+14,CUS-0210,Halton Catering #9,Corporate Office,Vaughan,Mateo Tremblay,(416) 361-5984,mateo.tremblay@haltoncatering.ca,At-Risk,2026-09-07,99,12,12193.93,Account Check-In & Reorder Nudge
+15,CUS-0229,Port Credit Holdings #9,Medical/Dental Clinic,Toronto,Mei Brown,(416) 558-5205,mei.brown@portcredithold.ca,At-Risk,2026-08-28,109,9,12156.84,Account Check-In & Reorder Nudge
+16,CUS-0243,Junction Foods #7,Logistics Warehouse,Vaughan,Omar Patel,(437) 315-7790,omar.patel@junctionfoods7.ca,At-Risk,2026-08-17,120,14,12004.66,Account Check-In & Reorder Nudge
+17,CUS-0246,Port Credit Bakery #2,Corporate Office,Ajax,Mateo Lee,(416) 545-5965,mateo.lee@portcreditbake.ca,At-Risk,2026-09-13,93,12,11934.88,Account Check-In & Reorder Nudge
+18,CUS-0209,Eglinton Logistics #3,Independent Restaurant,Brampton,Arjun Macdonald,(437) 521-7660,arjun.macdonald@eglintonlogist.ca,At-Risk,2026-08-03,134,10,11120.32,Account Check-In & Reorder Nudge
+19,CUS-0234,Spadina Roasters #3,Cafe & Bakery,Oakville,Mei Bhatia,(647) 876-5612,mei.bhatia@spadinaroaster.ca,At-Risk,2026-09-11,95,11,10897.23,Account Check-In & Reorder Nudge
+20,CUS-0284,Square One Bakery #7,Logistics Warehouse,Scarborough,Samir Desai,(416) 643-5072,samir.desai@squareonebaker.ca,Dormant,2026-06-13,185,7,10818.39,Win-Back Offer (10% next order)
+21,CUS-0201,Yonge Dental #7,Logistics Warehouse,Mississauga,Elena Chen,(905) 428-9450,elena.chen@yongedental7.ca,At-Risk,2026-08-08,129,12,10817.46,Account Check-In & Reorder Nudge
+22,CUS-0205,Square One Pharmacy #3,Logistics Warehouse,Markham,Wei Bhatia,(437) 261-3332,,At-Risk,2026-09-05,101,13,10758.03,Account Check-In & Reorder Nudge
+23,CUS-0219,Distillery Holdings #8,Cafe & Bakery,Vaughan,Liam Kim,(905) 230-5602,liam.kim@distilleryhold.ca,At-Risk,2026-09-05,101,7,9911.45,Account Check-In & Reorder Nudge
+24,CUS-0224,Peel Market #7,Independent Restaurant,Toronto,Priya Martin,(905) 992-2817,priya.martin@peelmarket7.ca,At-Risk,2026-08-08,129,7,9892.07,Account Check-In & Reorder Nudge
+25,CUS-0217,Liberty Cafe #9,Independent Restaurant,Toronto,Mateo Campbell,(905) 629-4267,mateo.campbell@libertycafe9.ca,At-Risk,2026-09-07,99,9,9844.24,Account Check-In & Reorder Nudge
+26,CUS-0223,King West Bakery #5,Logistics Warehouse,Toronto,Fatima Patel,(647) 828-4300,fatima.patel@kingwestbakery.ca,At-Risk,2026-09-02,104,10,9457.59,Account Check-In & Reorder Nudge
+27,CUS-0211,King West Catering #7,Independent Restaurant,Brampton,Samir Brown,(647) 605-9412,samir.brown@kingwestcateri.ca,At-Risk,2026-09-02,104,14,9357.02,Account Check-In & Reorder Nudge
+28,CUS-0239,Queen St Physio #3,Medical/Dental Clinic,Pickering,Hannah Bhatia,(905) 766-1999,,At-Risk,2026-08-13,124,9,9157.75,Account Check-In & Reorder Nudge
+29,CUS-0233,Junction Dental #7,Logistics Warehouse,Etobicoke,Fatima Patel,(437) 869-3703,fatima.patel@junctiondental.ca,At-Risk,2026-08-21,116,9,9128.54,Account Check-In & Reorder Nudge
+30,CUS-0259,Credit Valley Foods #2,Retail & Grocery,Etobicoke,Kevin Kowalski,(647) 943-4643,kevin.kowalski@creditvalleyfo.ca,Dormant,2026-05-09,220,7,9082.62,Win-Back Offer (10% next order)
+31,CUS-0263,High Park Dental #9,Logistics Warehouse,Markham,Emma Campbell,(647) 623-1885,emma.campbell@highparkdental.ca,Dormant,2026-06-05,193,8,8984.9,Win-Back Offer (10% next order)
+32,CUS-0283,Lakeshore Cafe #9,Independent Restaurant,Toronto,Mateo Kim,(416) 921-9598,mateo.kim@lakeshorecafe9.ca,Dormant,2026-05-04,225,6,8866.02,Win-Back Offer (10% next order)
+33,CUS-0203,High Park Pharmacy #5,Medical/Dental Clinic,North York,Kevin Silva,(905) 950-9954,kevin.silva@highparkpharma.ca,At-Risk,2026-09-08,98,12,8704.46,Account Check-In & Reorder Nudge
+34,CUS-0255,Port Credit Kitchen #8,Catering & Events,Richmond Hill,Chloe Macdonald,(647) 423-8646,chloe.macdonald@portcreditkitc.ca,At-Risk,2026-08-25,112,8,8634.29,Account Check-In & Reorder Nudge
+35,CUS-0240,Distillery Cafe #9,Cafe & Bakery,Etobicoke,Fatima Rossi,(416) 604-1568,fatima.rossi@distillerycafe.ca,At-Risk,2026-07-21,147,5,8479.45,Account Check-In & Reorder Nudge
+36,CUS-0221,High Park Foods #7,Cafe & Bakery,Brampton,Wei Martin,(647) 955-6878,wei.martin@highparkfoods7.ca,At-Risk,2026-08-23,114,10,8308.93,Account Check-In & Reorder Nudge
+37,CUS-0269,Bloor Market #3,Medical/Dental Clinic,Toronto,Sofia Macdonald,(647) 644-3192,sofia.macdonald@bloormarket3.ca,Dormant,2026-06-11,187,6,8166.29,Win-Back Offer (10% next order)
+38,CUS-0218,Dundas Express #2,Catering & Events,Richmond Hill,Samir Lee,(437) 757-8940,samir.lee@dundasexpress2.ca,At-Risk,2026-09-14,92,12,7798.1,Account Check-In & Reorder Nudge
+39,CUS-0212,Yonge Market #2,Catering & Events,Richmond Hill,Omar Wong,(905) 296-8570,omar.wong@yongemarket2.ca,At-Risk,2026-08-11,126,9,7584.78,Account Check-In & Reorder Nudge
+40,CUS-0237,Bloor Foods #9,Retail & Grocery,North York,Mateo Smith,(437) 389-7078,mateo.smith@bloorfoods9.ca,At-Risk,2026-08-09,128,8,7582.9,Account Check-In & Reorder Nudge
+41,CUS-0245,High Park Medical #2,Medical/Dental Clinic,Brampton,Daniel Nguyen,(437) 239-7484,daniel.nguyen@highparkmedica.ca,At-Risk,2026-09-13,93,11,7552.59,Account Check-In & Reorder Nudge
+42,CUS-0265,Liberty Holdings #4,Retail & Grocery,Oakville,Olivia Patel,(437) 480-4430,olivia.patel@libertyholding.ca,Dormant,2026-05-20,209,6,7538.25,Win-Back Offer (10% next order)
+43,CUS-0282,Liberty Grill #4,Corporate Office,Etobicoke,Chloe Desai,(416) 900-3140,chloe.desai@libertygrill4.ca,Dormant,2026-05-24,205,5,7416.5,Win-Back Offer (10% next order)
+44,CUS-0291,Junction Supply #7,Independent Restaurant,Ajax,Olivia Singh,(437) 343-7704,olivia.singh@junctionsupply.ca,Dormant,2026-05-31,198,7,7344.79,Win-Back Offer (10% next order)
+45,CUS-0280,Peel Market #3,Corporate Office,Richmond Hill,Omar Al-Mansoor,(437) 906-8835,omar.al-mansoor@peelmarket3.ca,Dormant,2026-05-23,206,8,7309.15,Win-Back Offer (10% next order)
+46,CUS-0256,Bayview Foods #3,Logistics Warehouse,Toronto,Elena Lee,(647) 505-2771,,Dormant,2026-04-26,233,6,7264.6,Win-Back Offer (10% next order)
+47,CUS-0289,Junction Catering #9,Medical/Dental Clinic,Oakville,Olivia Brown,(437) 539-8751,olivia.brown@junctioncateri.ca,Dormant,2026-04-25,234,7,7205.32,Win-Back Offer (10% next order)
+48,CUS-0204,Queen St Bistro #8,Cafe & Bakery,Toronto,Hannah Lee,(416) 543-1023,hannah.lee@queenstbistro8.ca,At-Risk,2026-08-25,112,8,7047.58,Account Check-In & Reorder Nudge
+49,CUS-0244,High Park Physio #3,Catering & Events,Etobicoke,Emma Rossi,(647) 620-5327,emma.rossi@highparkphysio.ca,At-Risk,2026-09-12,94,7,7021.7,Account Check-In & Reorder Nudge
+50,CUS-0290,Port Credit Grill #3,Catering & Events,Mississauga,Elena Brown,(416) 549-6818,,Dormant,2026-06-07,191,8,6941.6,Win-Back Offer (10% next order)
+51,CUS-0279,Lakeshore Roasters #2,Retail & Grocery,Brampton,Marcus Singh,(647) 566-8171,marcus.singh@lakeshoreroast.ca,Dormant,2026-04-17,242,7,6828.75,Win-Back Offer (10% next order)
+52,CUS-0277,Lakeshore Medical #4,Catering & Events,Mississauga,Ethan Smith,(416) 462-4787,ethan.smith@lakeshoremedic.ca,Dormant,2026-03-11,279,6,6579.01,Win-Back Offer (10% next order)
+53,CUS-0228,Peel Bakery #3,Cafe & Bakery,North York,Lucas Smith,(905) 555-6234,lucas.smith@peelbakery3.ca,At-Risk,2026-08-17,120,4,6531.55,Account Check-In & Reorder Nudge
+54,CUS-0295,Unionville Holdings #8,Logistics Warehouse,Richmond Hill,Samir Brown,(647) 607-6617,samir.brown@unionvillehold.ca,Dormant,2026-04-09,250,8,6404.47,Win-Back Offer (10% next order)
+55,CUS-0293,King West Physio #9,Retail & Grocery,North York,Kevin Hassan,(905) 710-1071,kevin.hassan@kingwestphysio.ca,Dormant,2026-05-28,201,7,6371.14,Win-Back Offer (10% next order)
+56,CUS-0273,Junction Kitchen #9,Cafe & Bakery,Ajax,Mei Patel,(647) 630-2654,,Dormant,2026-05-10,219,5,6226.57,Win-Back Offer (10% next order)
+57,CUS-0274,Yonge Logistics #8,Logistics Warehouse,Mississauga,Grace Desai,(416) 489-2867,grace.desai@yongelogistics.ca,Dormant,2026-05-20,209,8,6190.34,Win-Back Offer (10% next order)
+58,CUS-0235,Lakeshore Roasters #8,Logistics Warehouse,Etobicoke,Fatima Nguyen,(416) 569-1062,fatima.nguyen@lakeshoreroast.ca,At-Risk,2026-08-13,124,7,6187.33,Account Check-In & Reorder Nudge
+59,CUS-0271,Spadina Physio #7,Retail & Grocery,Ajax,Olivia Campbell,(647) 989-9761,olivia.campbell@spadinaphysio7.ca,Dormant,2026-03-10,280,7,6083.41,Win-Back Offer (10% next order)
+60,CUS-0260,Thornhill Medical #7,Medical/Dental Clinic,Scarborough,Arjun Wong,(905) 500-2599,arjun.wong@thornhillmedic.ca,Dormant,2026-03-20,270,4,5991.65,Win-Back Offer (10% next order)
+61,CUS-0257,Peel Kitchen #7,Medical/Dental Clinic,Vaughan,Marcus Rossi,(905) 353-9475,marcus.rossi@peelkitchen7.ca,Dormant,2026-05-21,208,4,5956.7,Win-Back Offer (10% next order)
+62,CUS-0231,Halton Express #8,Catering & Events,Mississauga,Fatima Martin,(905) 366-8393,fatima.martin@haltonexpress8.ca,At-Risk,2026-08-21,116,7,5900.43,Account Check-In & Reorder Nudge
+63,CUS-0299,Bloor Cafe #2,Independent Restaurant,Scarborough,Liam Campbell,(905) 254-1927,liam.campbell@bloorcafe2.ca,Dormant,2026-05-21,208,5,5807.37,Win-Back Offer (10% next order)
+64,CUS-0275,Liberty Catering #5,Catering & Events,Vaughan,Ethan Kowalski,(647) 920-7713,ethan.kowalski@libertycaterin.ca,Dormant,2026-06-08,190,5,5616.3,Win-Back Offer (10% next order)
+65,CUS-0242,Unionville Cafe #5,Cafe & Bakery,Pickering,Nadia Al-Mansoor,(647) 944-2097,nadia.al-mansoor@unionvillecafe.ca,At-Risk,2026-09-04,102,8,5570.32,Account Check-In & Reorder Nudge
+66,CUS-0285,Unionville Foods #4,Logistics Warehouse,Scarborough,Olivia Patel,(905) 717-8688,olivia.patel@unionvillefood.ca,Dormant,2026-06-01,197,5,5566.61,Win-Back Offer (10% next order)
+67,CUS-0268,Unionville Bistro #5,Retail & Grocery,Markham,Chloe Rossi,(905) 305-7284,chloe.rossi@unionvillebist.ca,Dormant,2026-06-15,183,6,5511.64,Win-Back Offer (10% next order)
+68,CUS-0227,Square One Pharmacy #4,Retail & Grocery,Brampton,Liam Martin,(437) 989-1530,liam.martin@squareonepharm.ca,At-Risk,2026-09-10,96,9,5256.22,Account Check-In & Reorder Nudge
+69,CUS-0202,Yorkville Grill #6,Medical/Dental Clinic,Vaughan,Noah Wong,(437) 208-7044,noah.wong@yorkvillegrill.ca,At-Risk,2026-08-10,127,6,5242.7,Account Check-In & Reorder Nudge
+70,CUS-0294,Junction Cafe #9,Catering & Events,Scarborough,Arjun Martin,(905) 948-3103,arjun.martin@junctioncafe9.ca,Dormant,2026-06-05,193,6,5197.87,Win-Back Offer (10% next order)
+71,CUS-0262,Rouge Holdings #7,Logistics Warehouse,Vaughan,Sofia Macdonald,(416) 681-1879,sofia.macdonald@rougeholdings7.ca,Dormant,2026-05-25,204,7,5186.53,Win-Back Offer (10% next order)
+72,CUS-0267,Credit Valley Bistro #2,Cafe & Bakery,Scarborough,Grace Lee,(416) 529-9700,grace.lee@creditvalleybi.ca,Dormant,2026-05-04,225,6,5096.94,Win-Back Offer (10% next order)
+73,CUS-0253,High Park Catering #5,Cafe & Bakery,Pickering,Elena Kowalski,(647) 867-7709,elena.kowalski@highparkcateri.ca,At-Risk,2026-09-07,99,9,5087.17,Account Check-In & Reorder Nudge
+74,CUS-0300,Spadina Pharmacy #6,Catering & Events,Brampton,Olivia Rossi,(905) 971-9866,olivia.rossi@spadinapharmac.ca,Dormant,2026-04-29,230,7,4908.87,Win-Back Offer (10% next order)
+75,CUS-0238,Halton Market #9,Medical/Dental Clinic,Toronto,Omar Macdonald,(647) 431-5400,omar.macdonald@haltonmarket9.ca,At-Risk,2026-09-07,99,6,4531.26,Account Check-In & Reorder Nudge
+76,CUS-0264,Queen St Catering #7,Logistics Warehouse,Richmond Hill,Omar Nguyen,(647) 932-3954,omar.nguyen@queenstcaterin.ca,Dormant,2026-05-09,220,5,4397.9,Win-Back Offer (10% next order)
+77,CUS-0252,Halton Group #4,Retail & Grocery,Vaughan,Samir Smith,(647) 228-7333,samir.smith@haltongroup4.ca,At-Risk,2026-07-24,144,12,4330.65,Account Check-In & Reorder Nudge
+78,CUS-0270,Halton Catering #4,Independent Restaurant,Richmond Hill,Wei Brown,(905) 416-1359,wei.brown@haltoncatering.ca,Dormant,2026-04-28,231,4,4021.08,Win-Back Offer (10% next order)
+79,CUS-0220,Distillery Group #5,Independent Restaurant,Brampton,Wei Brown,(647) 746-1916,wei.brown@distillerygrou.ca,At-Risk,2026-08-21,116,6,3829.33,Account Check-In & Reorder Nudge
+80,CUS-0258,King West Foods #7,Cafe & Bakery,Pickering,Grace Patel,(437) 502-5250,grace.patel@kingwestfoods7.ca,Dormant,2026-06-12,186,5,3799.93,Win-Back Offer (10% next order)
+81,CUS-0298,Distillery Express #7,Independent Restaurant,Ajax,Chloe Wong,(437) 796-7839,chloe.wong@distilleryexpr.ca,Dormant,2026-05-08,221,2,3685.13,Win-Back Offer (10% next order)
+82,CUS-0247,Liberty Physio #5,Medical/Dental Clinic,Brampton,Grace Macdonald,(647) 475-7828,grace.macdonald@libertyphysio5.ca,At-Risk,2026-08-23,114,4,3569.28,Account Check-In & Reorder Nudge
+83,CUS-0214,Yonge Dental #2,Cafe & Bakery,Mississauga,Marcus Macdonald,(905) 294-6432,marcus.macdonald@yongedental2.ca,At-Risk,2026-06-27,171,5,3517.42,Account Check-In & Reorder Nudge
+84,CUS-0208,Yonge Holdings #8,Catering & Events,Ajax,Grace Kim,(647) 663-5455,grace.kim@yongeholdings8.ca,At-Risk,2026-07-12,156,4,3392.0,Account Check-In & Reorder Nudge
+85,CUS-0249,Yorkville Pharmacy #8,Catering & Events,Brampton,Ethan Martin,(416) 377-4158,ethan.martin@yorkvillepharm.ca,At-Risk,2026-09-01,105,8,3289.8,Account Check-In & Reorder Nudge
+86,CUS-0266,High Park Market #9,Cafe & Bakery,Mississauga,Nadia Bhatia,(437) 613-8029,nadia.bhatia@highparkmarket.ca,Dormant,2026-06-02,196,6,3082.17,Win-Back Offer (10% next order)
+87,CUS-0272,Bayview Roasters #3,Catering & Events,Pickering,Liam Chen,(416) 626-8279,liam.chen@bayviewroaster.ca,Dormant,2026-04-23,236,4,2924.54,Win-Back Offer (10% next order)
+88,CUS-0261,Square One Kitchen #4,Medical/Dental Clinic,Pickering,Marcus Smith,(905) 563-4659,marcus.smith@squareonekitch.ca,Dormant,2026-03-03,287,3,2915.61,Win-Back Offer (10% next order)
+89,CUS-0194,Distillery Catering #4,Medical/Dental Clinic,Scarborough,Daniel Martin,(416) 517-8167,daniel.martin@distillerycate.ca,Dormant,2026-03-14,276,1,2717.05,Win-Back Offer (10% next order)
+90,CUS-0286,Spadina Dental #9,Cafe & Bakery,Oakville,Lucas Al-Mansoor,(416) 719-4648,lucas.al-mansoor@spadinadental9.ca,Dormant,2026-05-13,216,4,2430.37,Win-Back Offer (10% next order)
+91,CUS-0251,Thornhill Physio #2,Medical/Dental Clinic,Markham,Fatima Desai,(437) 381-8775,fatima.desai@thornhillphysi.ca,At-Risk,2026-08-12,125,5,2367.31,Account Check-In & Reorder Nudge
+92,CUS-0192,Yorkville Bistro #6,Independent Restaurant,Markham,Olivia Campbell,(647) 843-9209,olivia.campbell@yorkvillebistr.ca,Dormant,2026-05-16,213,1,2154.81,Win-Back Offer (10% next order)
+93,CUS-0297,Port Credit Express #5,Cafe & Bakery,Markham,Nadia Rossi,(647) 888-3173,nadia.rossi@portcreditexpr.ca,Dormant,2026-03-27,263,3,2117.14,Win-Back Offer (10% next order)
+94,CUS-0168,Liberty Express,Retail & Grocery,Ajax,Arjun Wong,(905) 701-5732,arjun.wong@libertyexpress.ca,Dormant,2026-05-19,210,1,2079.37,Win-Back Offer (10% next order)
+95,CUS-0278,Yonge Grill #2,Catering & Events,Mississauga,Arjun Chen,(647) 568-6123,arjun.chen@yongegrill2.ca,Dormant,2026-05-07,222,2,2052.85,Win-Back Offer (10% next order)
+96,CUS-0288,Liberty Bistro #3,Corporate Office,Richmond Hill,Olivia Wong,(416) 293-5990,olivia.wong@libertybistro3.ca,Dormant,2026-05-08,221,2,2012.37,Win-Back Offer (10% next order)
+97,CUS-0292,Bayview Catering #5,Catering & Events,Mississauga,Daniel Kowalski,(437) 395-6536,daniel.kowalski@bayviewcaterin.ca,Dormant,2026-01-25,324,4,1968.16,Win-Back Offer (10% next order)
+98,CUS-0276,King West Express #9,Retail & Grocery,Markham,Fatima Kim,(905) 202-1208,fatima.kim@kingwestexpres.ca,Dormant,2025-12-28,352,2,1745.73,Win-Back Offer (10% next order)
+99,CUS-0198,Distillery Group #2,Catering & Events,North York,Kevin Singh,(647) 361-5179,kevin.singh@distillerygrou.ca,At-Risk,2026-08-27,110,1,1562.66,Account Check-In & Reorder Nudge
+100,CUS-0167,Dundas Pharmacy,Cafe & Bakery,Mississauga,Chloe Nguyen,(437) 628-3258,chloe.nguyen@dundaspharmacy.ca,Dormant,2026-03-27,263,1,1485.43,Win-Back Offer (10% next order)
+101,CUS-0281,Thornhill Market #3,Retail & Grocery,Brampton,Grace Chen,(905) 306-7816,grace.chen@thornhillmarke.ca,Dormant,2026-06-12,186,3,1448.07,Win-Back Offer (10% next order)
+102,CUS-0172,Rouge Physio,Catering & Events,Ajax,Marcus Brown,(647) 233-8368,marcus.brown@rougephysio.ca,Dormant,2026-01-30,319,1,1430.49,Win-Back Offer (10% next order)
+103,CUS-0225,Halton Dental #7,Retail & Grocery,Ajax,Daniel Martin,(416) 544-5944,daniel.martin@haltondental7.ca,At-Risk,2026-07-17,151,4,1419.72,Account Check-In & Reorder Nudge
+104,CUS-0176,Thornhill Logistics,Catering & Events,Ajax,Priya Brown,(905) 928-6277,priya.brown@thornhilllogis.ca,At-Risk,2026-07-24,144,1,1359.3,Account Check-In & Reorder Nudge
+105,CUS-0149,Spadina Logistics,Medical/Dental Clinic,Vaughan,Mateo Silva,(905) 264-3739,mateo.silva@spadinalogisti.ca,Dormant,2025-12-22,358,1,1342.13,Win-Back Offer (10% next order)
+106,CUS-0151,Eglinton Grill,Cafe & Bakery,Mississauga,Sofia Patel,(437) 540-7224,sofia.patel@eglintongrill.ca,Dormant,2026-02-17,301,1,1339.14,Win-Back Offer (10% next order)
+107,CUS-0191,Queen St Foods #8,Logistics Warehouse,Oakville,Elena Singh,(437) 988-2195,elena.singh@queenstfoods8.ca,Dormant,2025-12-14,366,1,1306.35,Win-Back Offer (10% next order)
+108,CUS-0195,King West Bakery #3,Independent Restaurant,Richmond Hill,Omar Desai,(416) 516-3877,omar.desai@kingwestbakery.ca,At-Risk,2026-09-06,100,1,1169.77,Account Check-In & Reorder Nudge
+109,CUS-0197,Square One Physio #2,Catering & Events,Oakville,Sarah Al-Mansoor,(416) 469-2262,sarah.al-mansoor@squareonephysi.ca,Dormant,2026-01-12,337,1,1104.48,Win-Back Offer (10% next order)
+110,CUS-0180,Eglinton Medical,Medical/Dental Clinic,Vaughan,Sofia Kim,(905) 779-8951,sofia.kim@eglintonmedica.ca,Dormant,2026-04-26,233,1,1075.42,Win-Back Offer (10% next order)
+111,CUS-0216,Spadina Group #5,Medical/Dental Clinic,Brampton,Mateo Macdonald,(905) 235-5026,mateo.macdonald@spadinagroup5.ca,At-Risk,2026-08-23,114,4,947.83,Account Check-In & Reorder Nudge
+112,CUS-0163,Thornhill Market,Retail & Grocery,Brampton,Elena Bhatia,(437) 229-4232,elena.bhatia@thornhillmarke.ca,Dormant,2026-03-25,265,1,908.28,Win-Back Offer (10% next order)
+113,CUS-0183,Halton Market #2,Retail & Grocery,Richmond Hill,Sofia Brown,(437) 871-2494,sofia.brown@haltonmarket2.ca,Dormant,2026-01-04,345,1,884.66,Win-Back Offer (10% next order)
+114,CUS-0148,Bloor Cafe,Catering & Events,Richmond Hill,Noah Wong,(905) 785-9537,noah.wong@bloorcafe.ca,Dormant,2026-03-01,289,1,863.35,Win-Back Offer (10% next order)
+115,CUS-0296,Don Mills Logistics #4,Logistics Warehouse,Richmond Hill,Samir Hassan,(647) 918-9975,samir.hassan@donmillslogist.ca,Dormant,2026-06-06,192,2,842.64,Win-Back Offer (10% next order)
+116,CUS-0196,Port Credit Logistics #2,Corporate Office,Brampton,Chloe Hassan,(647) 370-7092,chloe.hassan@portcreditlogi.ca,Dormant,2026-01-29,320,1,826.93,Win-Back Offer (10% next order)
+117,CUS-0182,Rouge Catering #4,Medical/Dental Clinic,Pickering,Arjun Al-Mansoor,(416) 870-6905,arjun.al-mansoor@rougecatering4.ca,At-Risk,2026-08-29,108,1,817.95,Account Check-In & Reorder Nudge
+118,CUS-0181,Unionville Roasters #2,Retail & Grocery,Mississauga,Omar Patel,(416) 361-8230,omar.patel@unionvilleroas.ca,Dormant,2026-05-10,219,1,807.97,Win-Back Offer (10% next order)
+119,CUS-0169,Halton Bistro,Cafe & Bakery,North York,Mei Campbell,(437) 618-9056,mei.campbell@haltonbistro.ca,Dormant,2026-02-21,297,1,796.5,Win-Back Offer (10% next order)
+120,CUS-0184,Harbourfront Catering #9,Cafe & Bakery,Mississauga,Kevin Brown,(437) 209-1132,kevin.brown@harbourfrontca.ca,At-Risk,2026-08-09,128,1,780.48,Account Check-In & Reorder Nudge
+121,CUS-0287,Credit Valley Bakery #3,Corporate Office,North York,Kevin Macdonald,(416) 710-8324,kevin.macdonald@creditvalleyba.ca,Dormant,2026-02-08,310,2,777.82,Win-Back Offer (10% next order)
+122,CUS-0171,High Park Medical,Logistics Warehouse,Scarborough,Emma Martin,(416) 474-9898,,Dormant,2026-01-13,336,1,772.2,Win-Back Offer (10% next order)
+123,CUS-0199,High Park Physio #5,Logistics Warehouse,Ajax,Liam Chen,(416) 450-1753,liam.chen@highparkphysio.ca,At-Risk,2026-06-30,168,1,761.74,Account Check-In & Reorder Nudge
+124,CUS-0154,Spadina Express,Retail & Grocery,Toronto,Omar Kowalski,(437) 498-2133,,At-Risk,2026-08-04,133,1,716.63,Account Check-In & Reorder Nudge
+125,CUS-0187,Don Mills Group #5,Retail & Grocery,Pickering,Priya Bhatia,(437) 422-2420,priya.bhatia@donmillsgroup5.ca,Dormant,2026-02-27,291,1,700.8,Win-Back Offer (10% next order)
+126,CUS-0178,Credit Valley Supply,Medical/Dental Clinic,Ajax,Samir Lee,(437) 699-6362,samir.lee@creditvalleysu.ca,Dormant,2026-06-07,191,1,699.16,Win-Back Offer (10% next order)
+127,CUS-0162,Port Credit Physio,Catering & Events,Toronto,Lucas Tremblay,(905) 958-4996,lucas.tremblay@portcreditphys.ca,Dormant,2026-02-17,301,1,675.73,Win-Back Offer (10% next order)
+128,CUS-0174,Queen St Catering,Catering & Events,Markham,Olivia Martin,(647) 745-5605,olivia.martin@queenstcaterin.ca,Dormant,2025-12-20,360,1,670.3,Win-Back Offer (10% next order)
+129,CUS-0164,Rouge Foods,Retail & Grocery,Toronto,Mei Kowalski,(647) 970-2025,mei.kowalski@rougefoods.ca,At-Risk,2026-09-02,104,1,597.08,Account Check-In & Reorder Nudge
+130,CUS-0150,Rouge Pharmacy,Catering & Events,North York,Noah Lee,(647) 452-9123,noah.lee@rougepharmacy.ca,Dormant,2026-02-28,290,1,588.9,Win-Back Offer (10% next order)
+131,CUS-0153,Square One Medical,Catering & Events,Etobicoke,Wei Kim,(437) 487-7437,wei.kim@squareonemedic.ca,Dormant,2026-03-17,273,1,483.52,Win-Back Offer (10% next order)
+132,CUS-0190,Dundas Medical #8,Cafe & Bakery,Mississauga,Fatima Desai,(416) 740-1197,fatima.desai@dundasmedical8.ca,Dormant,2025-12-20,360,1,456.6,Win-Back Offer (10% next order)
+133,CUS-0155,Unionville Medical,Retail & Grocery,Brampton,Sofia Brown,(647) 874-3525,sofia.brown@unionvillemedi.ca,Dormant,2026-02-12,306,1,419.44,Win-Back Offer (10% next order)
+134,CUS-0186,Halton Pharmacy #4,Catering & Events,Richmond Hill,Priya Nguyen,(416) 743-1138,priya.nguyen@haltonpharmacy.ca,At-Risk,2026-09-07,99,1,313.61,Account Check-In & Reorder Nudge
+135,CUS-0147,Rouge Grill,Logistics Warehouse,Scarborough,Ethan Bhatia,(416) 226-2468,ethan.bhatia@rougegrill.ca,Dormant,2026-05-01,228,1,294.89,Win-Back Offer (10% next order)
+136,CUS-0170,Yorkville Bistro,Medical/Dental Clinic,Markham,Olivia Al-Mansoor,(905) 750-5729,olivia.al-mansoor@yorkvillebistr.ca,Dormant,2026-02-20,298,1,294.05,Win-Back Offer (10% next order)
+137,CUS-0193,Rouge Foods #3,Logistics Warehouse,Pickering,Hannah Desai,(905) 484-2369,hannah.desai@rougefoods3.ca,Dormant,2026-03-15,275,1,269.64,Win-Back Offer (10% next order)
+138,CUS-0179,Square One Dental,Corporate Office,Ajax,Marcus Lee,(416) 747-7516,marcus.lee@squareonedenta.ca,Dormant,2026-02-07,311,1,246.81,Win-Back Offer (10% next order)
+139,CUS-0173,Yorkville Grill,Catering & Events,Mississauga,Wei Kowalski,(647) 927-8015,wei.kowalski@yorkvillegrill.ca,Dormant,2026-06-01,197,1,238.95,Win-Back Offer (10% next order)
+140,CUS-0156,Credit Valley Dental,Logistics Warehouse,North York,Fatima Martin,(437) 747-9300,fatima.martin@creditvalleyde.ca,At-Risk,2026-08-05,132,1,225.04,Account Check-In & Reorder Nudge
+141,CUS-0159,Distillery Supply,Logistics Warehouse,Scarborough,Samir Martin,(905) 656-7129,samir.martin@distillerysupp.ca,At-Risk,2026-07-20,148,1,214.47,Account Check-In & Reorder Nudge
+142,CUS-0165,Lakeshore Kitchen,Catering & Events,Pickering,Fatima Hassan,(647) 811-7367,fatima.hassan@lakeshorekitch.ca,At-Risk,2026-06-23,175,1,197.59,Account Check-In & Reorder Nudge
+143,CUS-0175,Spadina Holdings,Medical/Dental Clinic,Ajax,Sofia Martin,(647) 726-2560,sofia.martin@spadinaholding.ca,Dormant,2026-03-12,278,1,178.64,Win-Back Offer (10% next order)
+144,CUS-0161,Peel Grill,Logistics Warehouse,Markham,Fatima Lee,(437) 299-8178,fatima.lee@peelgrill.ca,Dormant,2026-02-26,292,1,174.86,Win-Back Offer (10% next order)
+145,CUS-0157,Junction Roasters,Retail & Grocery,Oakville,Hannah Desai,(416) 311-5067,hannah.desai@junctionroaste.ca,Dormant,2026-03-04,286,1,173.97,Win-Back Offer (10% next order)
+146,CUS-0188,Queen St Physio #8,Corporate Office,Oakville,Lucas Nguyen,(905) 483-2380,,Dormant,2026-04-26,233,1,171.84,Win-Back Offer (10% next order)
+147,CUS-0152,Don Mills Holdings,Catering & Events,Richmond Hill,Marcus Desai,(905) 507-6253,marcus.desai@donmillsholdin.ca,At-Risk,2026-07-24,144,1,151.76,Account Check-In & Reorder Nudge

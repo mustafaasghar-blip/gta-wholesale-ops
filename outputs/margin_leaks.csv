@@ -1,0 +1,4 @@
+leak_id,category,issue,affected_orders,estimated_annual_impact,observed_metric,recommended_fix
+LEAK-01,Foodservice Supplies,Unapproved Sales Rep Discounting (>15% off list),536,117127.25,Avg 23.0% discount (GM 14.5%),Cap rep discretion at 10%; require manager approval above 12%.
+LEAK-02,Safety & PPE,Expedited LTL Freight Surcharges (>$25/order),581,27113.35,Avg $56.67/order freight (GM 26.7%),Consolidate weekly supplier POs and pass rush-delivery fees to buyer.
+LEAK-03,Packaging & Disposables,High-Volume Promo Over-Discounting (>=12% off),283,66491.04,Avg 16.0% discount (GM 22.1%),Replace flat % promo with tiered case-quantity rebates.

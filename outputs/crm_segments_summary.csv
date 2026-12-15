@@ -1,0 +1,5 @@
+crm_segment,customer_count,share_pct,total_lifetime_value,avg_lifetime_value,avg_orders
+Repeat,145,48.3,4081089.43,28145.44,28.9
+One-Time,8,2.7,8171.75,1021.47,1.0
+At-Risk,68,22.7,503290.46,7401.33,7.9
+Dormant,79,26.3,265316.77,3358.44,3.4

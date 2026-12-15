@@ -1,0 +1,13 @@
+task_id,document_or_task,category,owner,due_date,priority,status
+ADM-001,Q4 Ontario HST Return & ITC Reconciliation,Tax & Compliance,Finance Lead,2026-12-31,High,In Progress
+ADM-002,WSIB Quarterly Insurable Earnings Filing,Compliance,Office Admin,2026-12-22,High,Pending Review
+ADM-003,Dormant & At-Risk CRM Outreach (Top 25 Accounts),Sales Ops,Account Manager,2026-12-19,High,In Progress
+ADM-004,Weekly Supplier Purchase Orders (40 Low-Stock SKUs),Procurement,Supply Chain,2026-12-17,Critical,Ready to Issue
+ADM-005,Foodservice Discount Policy Cap Memo (<10% Rep Limit),Finance Governance,Operations Dir.,2026-12-20,High,Drafted
+ADM-006,Safety & PPE LTL Freight Consolidation SOP,Logistics,Warehouse Mgr.,2026-12-23,Medium,In Progress
+ADM-007,Mississauga Warehouse Lease Insurance Certificate Renewal,Facility,Office Admin,2027-01-05,Medium,Scheduled
+ADM-008,Year-End Physical Inventory Cycle Count Schedule,Warehouse Ops,Warehouse Mgr.,2026-12-28,High,Approved
+ADM-009,CoreLine PPE Imports Lead-Time SLA Review,Vendor Mgmt,Procurement,2027-01-08,Medium,Pending
+ADM-010,Overdue A/R Aging Follow-Up Notices (5% of Orders),Billing & A/R,Office Admin,2026-12-18,High,In Progress
+ADM-011,2027 GTA Fleet Fuel Card & Maintenance Budget,Fleet Ops,Finance Lead,2026-12-30,Low,Completed
+ADM-012,Customer Master Email Hygiene & Deduplication Audit,Data Governance,Data Analyst,2026-12-24,Medium,Completed
