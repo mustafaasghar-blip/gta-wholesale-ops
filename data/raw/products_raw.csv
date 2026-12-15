@@ -1,0 +1,203 @@
+product_id,sku,product_name,category,supplier_id,unit_cost,list_price,uom
+PRD-0001,ML-1001,Kraft Takeout Box (Heavy Duty),packaging & disposables,SUP-001,,102.61,Carton
+PRD-0002,ML-1002,All-Purpose Cleaner 4L (Bulk Pack),Janitorial & Sanitation,SUP-006,31.7,45.79,Pack
+PRD-0003,ML-1003,Canola Frying Oil 16L (Eco),Foodservice Supplies,SUP-007,16.24,$22.88,Pack
+PRD-0004,ML-1004,Copy Paper 8.5x11 Case (Commercial),Office & Breakroom,SUP-012,30.59,42.61,Carton
+PRD-0005,ML-1005,N95 Respirator 20pk (Pro),Safety & PPE,SUP-013,89.76,134.06,Roll
+PRD-0006,ML-1006,Compostable Cup 12oz (Standard),Packaging & Disposables,SUP-003,77.76,$121.74,Pack
+PRD-0007,ML-1007,Disinfectant Wipes Tub (Heavy Duty),Janitorial & Sanitation,SUP-005,67.33,93.84,Box
+PRD-0008,ML-1008,Parchment Sheet 1000pk (Bulk Pack),Foodservice Supplies,SUP-008,90.77,148.55,Case
+PRD-0009,ML-1009,Medium Roast Coffee 2kg (Eco),Office & Breakroom,SUP-011,31.71,49.81,Pack
+PRD-0010,ML-1010,Safety Glasses Clear (Commercial),Safety & PPE,SUP-014,39.41,56.86,Pack
+PRD-0011,ML-1011,Compostable Cup 16oz (Pro),Packaging & Disposables,SUP-001,59.36,84.96,Box
+PRD-0012,ML-1012,Nitrile Gloves Box (Standard),Janitorial & Sanitation,SUP-005,47.1,68.81,Roll
+PRD-0013,ML-1013,Aluminum Foil 18in (Heavy Duty),Foodservice Supplies,SUP-007,65.67,107.23,Case
+PRD-0014,ML-1014,Sparkling Water 24pk (Bulk Pack),Office & Breakroom,SUP-010,77.12,125.05,Carton
+PRD-0015,ML-1015,First Aid Kit 50-Person (Eco),Safety & PPE,SUP-015,14.03,23.2,Roll
+PRD-0016,ML-1016,Corrugated Shipping Box (Commercial),Packaging & Disposables,SUP-003,26.25,40.16,Carton
+PRD-0017,ML-1017,2-Ply Bath Tissue 48pk (Pro),Janitorial & Sanitation,SUP-005,30.62,44.52,Roll
+PRD-0018,ML-1018,Coffee Stirrer Wood 1000pk (Standard),Foodservice Supplies,SUP-009,30.44,47.35,Roll
+PRD-0019,ML-1019,Dry Erase Marker 12pk (Heavy Duty),Office & Breakroom,SUP-011,38.73,65.04,Box
+PRD-0020,ML-1020,Cut-Resistant Glove (Bulk Pack),Safety & PPE,SUP-018,16.09,22.43,Case
+PRD-0021,ML-1021,Stretch Wrap Roll 18in (Eco),Packaging & Disposables,SUP-002,60.89,98.5,Carton
+PRD-0022,ML-1022,Hardwound Paper Towel (Commercial),Janitorial & Sanitation,SUP-004,40.63,63.33,Carton
+PRD-0023,ML-1023,Espresso Cup Sleeve (Pro),Foodservice Supplies,SUP-009,29.49, 45.59 ,Case
+PRD-0024,ML-1024,Ballpoint Pen 50pk (Standard),Office & Breakroom,SUP-012,68.68,108.82,Roll
+PRD-0025,ML-1025,Earplugs Foam 200pr (Heavy Duty),Safety & PPE,SUP-015,72.68,107.72,Pack
+PRD-0026,ML-1026,Packing Tape 2in (Bulk Pack),Packaging & Disposables,SUP-016,21.71,29.98,Pack
+PRD-0027,ML-1027,Heavy Duty Trash Bag (Eco),Janitorial & Sanitation,SUP-005,50.89,71.85,Pack
+PRD-0028,ML-1028,Portion Cup 2oz (Commercial),Foodservice Supplies,SUP-009,50.89,73.26,Pack
+PRD-0029,ML-1029,Sticky Notes 24pk (Pro),Office & Breakroom,SUP-010,53.54,86.39,Roll
+PRD-0030,ML-1030,Steel Toe Overshoe (Standard),Safety & PPE,SUP-013,,89.32,Case
+PRD-0031,ML-1031,Foil Pan Full Size (Heavy Duty),Packaging & Disposables,SUP-003,81.87,133.41,Pack
+PRD-0032,ML-1032,Neutral Floor Cleaner 4L (Bulk Pack),Janitorial & Sanitation,SUP-005,13.34,21.92,Case
+PRD-0033,ML-1033,Apron Bib Black (Eco),Foodservice Supplies,SUP-007,69.61,113.1,Roll
+PRD-0034,ML-1034,Printer Toner Cartridge (Commercial),Office & Breakroom,SUP-010,19.22,29.26,Roll
+PRD-0035,ML-1035,Spill Kit Universal (Pro),Safety & PPE,SUP-014,30.63,50.29,Carton
+PRD-0036,ML-1036,Paper Bag w/ Handles (Standard),Packaging & Disposables,SUP-002,86.06,138.26,Box
+PRD-0037,ML-1037,Microfiber Cloth 24pk (Heavy Duty),Janitorial & Sanitation,SUP-006,41.82,66.14,Pack
+PRD-0038,ML-1038,Chef Hairnet 100pk (Bulk Pack),Foodservice Supplies,SUP-008,83.62,126.72,Box
+PRD-0039,ML-1039,File Folder Letter 100pk (Eco),Office & Breakroom,SUP-010,13.85,19.2,Roll
+PRD-0040,ML-1040,Caution Wet Floor Sign (Commercial),Safety & PPE,SUP-014,57.63,79.65,Case
+PRD-0041,ML-1041,Biodegradable Cutlery Kit (Pro),Packaging & Disposables,SUP-002,14.13,19.63,Pack
+PRD-0042,ML-1042,Foaming Hand Soap 1L (Standard),janitorial & sanitation,SUP-004,51.43,75.27,Carton
+PRD-0043,ML-1043,Food Prep Glove Vinyl (Heavy Duty),Foodservice Supplies,SUP-007,53.53,85.49,Roll
+PRD-0044,ML-1044,Tea Assortment 120ct (Bulk Pack),Office & Breakroom,SUP-012,47.97,77.49,Carton
+PRD-0045,ML-1045,Hard Hat CSA Class E (Eco),Safety & PPE,SUP-014,16.38,25.84,Pack
+PRD-0046,ML-1046,Thermal Receipt Roll (Commercial),Packaging & Disposables,SUP-016,42.83,70.2,Case
+PRD-0047,ML-1047,Mop Head Cotton 24oz (Pro),Janitorial & Sanitation,SUP-004,13.56,21.68,Case
+PRD-0048,ML-1048,Ketchup Packet 500pk (Standard),Foodservice Supplies,SUP-007,24.5,37.75,Box
+PRD-0049,ML-1049,Creamer Cups 360ct (Heavy Duty),Office & Breakroom,SUP-011,23.82,36.18,Case
+PRD-0050,ML-1050,Disposable Coverall (Bulk Pack),Safety & PPE,SUP-018,75.97,124.35,Case
+PRD-0051,ML-1051,Bubble Mailer 10x13 (Eco),Packaging & Disposables,SUP-001,62.95,97.08,Case
+PRD-0052,ML-1052,Glass Cleaner 4L (Commercial),Janitorial & Sanitation,SUP-004,85.85,140.33,Box
+PRD-0053,ML-1053,Sugar Packet 2000pk (Pro),Foodservice Supplies,SUP-008,49.05,70.83,Carton
+PRD-0054,ML-1054,Paper Clip Box 1000ct (Standard),Office & Breakroom,SUP-010,22.25,30.72,Carton
+PRD-0055,ML-1055,Eye Wash Station 500ml (Heavy Duty),Safety & PPE,SUP-015,85.86,138.71,Pack
+PRD-0056,ML-1056,Cling Film 24in (Bulk Pack),Packaging & Disposables,SUP-016,66.67,106.62,Roll
+PRD-0057,ML-1057,Sanitizer Gel 1L (Eco),Janitorial & Sanitation,SUP-017,21.43,31.48,Case
+PRD-0058,ML-1058,Straws Paper 500pk (Commercial),Foodservice Supplies,SUP-009,69.93,97.78,Pack
+PRD-0059,ML-1059,Binder 2in 12pk (Pro),Office & Breakroom,SUP-010,,19.33,Roll
+PRD-0060,ML-1060,Reflective Traffic Cone (Standard),Safety & PPE,SUP-014,13.25,20.3,Box
+PRD-0061,ML-1061,Deli Container 16oz (Heavy Duty),Packaging & Disposables,SUP-001,58.19,92.09,Box
+PRD-0062,ML-1062,Urinal Screen 12pk (Bulk Pack),Janitorial & Sanitation,SUP-017,18.51,30.49,Box
+PRD-0063,ML-1063,Bamboo Skewer 500pk (Eco),Foodservice Supplies,SUP-009,58.14,91.04,Carton
+PRD-0064,ML-1064,Desk Organizer Mesh (Commercial),Office & Breakroom,SUP-012,57.24,87.97,Pack
+PRD-0065,ML-1065,Lockout Tagout Kit (Pro),Safety & PPE,SUP-014,64.42,94.97,Pack
+PRD-0066,ML-1066,Pizza Box 14in (Standard),Packaging & Disposables,SUP-016,19.43,30.58,Carton
+PRD-0067,ML-1067,Broom Angled Commercial (Heavy Duty),Janitorial & Sanitation,SUP-006,86.07,142.94,Case
+PRD-0068,ML-1068,Thermometer Digital Probe (Bulk Pack),Foodservice Supplies,SUP-008,60.37,93.51,Case
+PRD-0069,ML-1069,Shredder Oil 16oz (Eco),Office & Breakroom,SUP-010,53.39,81.78,Box
+PRD-0070,ML-1070,Back Support Belt (Commercial),Safety & PPE,SUP-015,82.05, 134.87 ,Pack
+PRD-0071,ML-1071,Napkin Dispenser Pack (Pro),Packaging & Disposables,SUP-003,21.67,35.32,Pack
+PRD-0072,ML-1072,Degreaser Concentrate 4L (Standard),Janitorial & Sanitation,SUP-004,64.27,$99.39,Case
+PRD-0073,ML-1073,Cutting Board NSF (Heavy Duty),Foodservice Supplies,SUP-007,30.58, 50.36 ,Roll
+PRD-0074,ML-1074,Laminating Pouch 100pk (Bulk Pack),Office & Breakroom,SUP-010,31.24,48.78,Pack
+PRD-0075,ML-1075,Hi-Vis Safety Vest (Eco),Safety & PPE,SUP-014,65.91,107.82,Roll
+PRD-0076,ML-1076,Kraft Takeout Box (Commercial),Packaging & Disposables,SUP-016,29.47,48.7,Case
+PRD-0077,ML-1077,All-Purpose Cleaner 4L (Pro),Janitorial & Sanitation,SUP-004,61.46,$100.11,Case
+PRD-0078,ML-1078,Canola Frying Oil 16L (Standard),Foodservice Supplies,SUP-007,36.35,51.59,Pack
+PRD-0079,ML-1079,Copy Paper 8.5x11 Case (Heavy Duty),Office & Breakroom,SUP-010,70.39,108.79,Carton
+PRD-0080,ML-1080,N95 Respirator 20pk (Bulk Pack),Safety & PPE,SUP-013,17.84,29.68,Box
+PRD-0081,ML-1081,Compostable Cup 12oz (Eco),Packaging & Disposables,SUP-001,78.19,121.57,Box
+PRD-0082,ML-1082,Disinfectant Wipes Tub (Commercial),Janitorial & Sanitation,SUP-017,19.14,28.18,Case
+PRD-0083,ML-1083,Parchment Sheet 1000pk (Pro),foodservice supplies,SUP-008,26.04,37.88,Case
+PRD-0084,ML-1084,Medium Roast Coffee 2kg (Standard),Office & Breakroom,SUP-011,73.64,121.16,Carton
+PRD-0085,ML-1085,Safety Glasses Clear (Heavy Duty),Safety & PPE,SUP-014,85.8,124.5,Box
+PRD-0086,ML-1086,Compostable Cup 16oz (Bulk Pack),Packaging & Disposables,SUP-002,82.1,113.91,Pack
+PRD-0087,ML-1087,Nitrile Gloves Box (Eco),Janitorial & Sanitation,SUP-017,75.49,123.74,Box
+PRD-0088,ML-1088,Aluminum Foil 18in (Commercial),Foodservice Supplies,SUP-008,,34.65,Carton
+PRD-0089,ML-1089,Sparkling Water 24pk (Pro),Office & Breakroom,SUP-010,80.19,116.01,Carton
+PRD-0090,ML-1090,First Aid Kit 50-Person (Standard),Safety & PPE,SUP-015,33.98,55.0,Box
+PRD-0091,ML-1091,Corrugated Shipping Box (Heavy Duty),Packaging & Disposables,SUP-002,10.48,15.07,Pack
+PRD-0092,ML-1092,2-Ply Bath Tissue 48pk (Bulk Pack),Janitorial & Sanitation,SUP-006,80.67,134.72,Pack
+PRD-0093,ML-1093,Coffee Stirrer Wood 1000pk (Eco),Foodservice Supplies,SUP-008,62.06,93.08,Roll
+PRD-0094,ML-1094,Dry Erase Marker 12pk (Commercial),Office & Breakroom,SUP-011,86.93,122.97,Pack
+PRD-0095,ML-1095,Cut-Resistant Glove (Pro),Safety & PPE,SUP-014,56.98, 95.45 ,Case
+PRD-0096,ML-1096,Stretch Wrap Roll 18in (Standard),Packaging & Disposables,SUP-001,58.31,86.51,Pack
+PRD-0097,ML-1097,Hardwound Paper Towel (Heavy Duty),Janitorial & Sanitation,SUP-017,59.12,90.66,Carton
+PRD-0098,ML-1098,Espresso Cup Sleeve (Bulk Pack),Foodservice Supplies,SUP-009,24.37,33.96,Carton
+PRD-0099,ML-1099,Ballpoint Pen 50pk (Eco),Office & Breakroom,SUP-010,51.91,84.2,Box
+PRD-0100,ML-1100,Earplugs Foam 200pr (Commercial),Safety & PPE,SUP-015,44.51,74.09,Pack
+PRD-0101,ML-1101,Packing Tape 2in (Pro),Packaging & Disposables,SUP-003,63.89,90.56,Pack
+PRD-0102,ML-1102,Heavy Duty Trash Bag (Standard),Janitorial & Sanitation,SUP-006,64.19,94.86,Pack
+PRD-0103,ML-1103,Portion Cup 2oz (Heavy Duty),Foodservice Supplies,SUP-009,19.13,28.81,Carton
+PRD-0104,ML-1104,Sticky Notes 24pk (Bulk Pack),Office & Breakroom,SUP-012,70.97,101.64,Roll
+PRD-0105,ML-1105,Steel Toe Overshoe (Eco),Safety & PPE,SUP-015,42.41,69.13,Pack
+PRD-0106,ML-1106,Foil Pan Full Size (Commercial),Packaging & Disposables,SUP-003,26.05,42.09,Roll
+PRD-0107,ML-1107,Neutral Floor Cleaner 4L (Pro),Janitorial & Sanitation,SUP-006,47.33,71.59,Box
+PRD-0108,ML-1108,Apron Bib Black (Standard),Foodservice Supplies,SUP-009,48.01,79.23,Box
+PRD-0109,ML-1109,Printer Toner Cartridge (Heavy Duty),Office & Breakroom,SUP-012,15.58,23.91,Roll
+PRD-0110,ML-1110,Spill Kit Universal (Bulk Pack),Safety & PPE,SUP-015,16.3,27.15,Box
+PRD-0111,ML-1111,Paper Bag w/ Handles (Eco),Packaging & Disposables,SUP-003,27.26,39.25,Case
+PRD-0112,ML-1112,Microfiber Cloth 24pk (Commercial),Janitorial & Sanitation,SUP-004,28.94,44.06,Case
+PRD-0113,ML-1113,Chef Hairnet 100pk (Pro),Foodservice Supplies,SUP-008,43.11,67.64,Box
+PRD-0114,ML-1114,File Folder Letter 100pk (Standard),Office & Breakroom,SUP-012,66.65,101.86,Box
+PRD-0115,ML-1115,Caution Wet Floor Sign (Heavy Duty),Safety & PPE,SUP-014,63.28,87.43,Case
+PRD-0116,ML-1116,Biodegradable Cutlery Kit (Bulk Pack),Packaging & Disposables,SUP-016,26.77,43.4,Roll
+PRD-0117,ML-1117,Foaming Hand Soap 1L (Eco),Janitorial & Sanitation,SUP-017,,18.46,Case
+PRD-0118,ML-1118,Food Prep Glove Vinyl (Commercial),Foodservice Supplies,SUP-008,19.63,29.83,Roll
+PRD-0119,ML-1119,Tea Assortment 120ct (Pro),Office & Breakroom,SUP-012,58.22,96.94,Carton
+PRD-0120,ML-1120,Hard Hat CSA Class E (Standard),Safety & PPE,SUP-018,77.85,120.23,Box
+PRD-0121,ML-1121,Thermal Receipt Roll (Heavy Duty),Packaging & Disposables,SUP-016,46.08,73.98,Pack
+PRD-0122,ML-1122,Mop Head Cotton 24oz (Bulk Pack),Janitorial & Sanitation,SUP-017,60.83, 88.96 ,Case
+PRD-0123,ML-1123,Ketchup Packet 500pk (Eco),Foodservice Supplies,SUP-009,32.36,47.29,Pack
+PRD-0124,ML-1124,Creamer Cups 360ct (Commercial),office & breakroom,SUP-012,15.23,21.71,Carton
+PRD-0125,ML-1125,Disposable Coverall (Pro),Safety & PPE,SUP-014,67.49,94.44,Carton
+PRD-0126,ML-1126,Bubble Mailer 10x13 (Standard),Packaging & Disposables,SUP-003,53.81,80.97,Box
+PRD-0127,ML-1127,Glass Cleaner 4L (Heavy Duty),Janitorial & Sanitation,SUP-017,41.02,66.08,Case
+PRD-0128,ML-1128,Sugar Packet 2000pk (Bulk Pack),Foodservice Supplies,SUP-009,40.26,55.63,Pack
+PRD-0129,ML-1129,Paper Clip Box 1000ct (Eco),Office & Breakroom,SUP-011,71.42,116.85,Carton
+PRD-0130,ML-1130,Eye Wash Station 500ml (Commercial),Safety & PPE,SUP-014,49.27,72.03,Carton
+PRD-0131,ML-1131,Cling Film 24in (Pro),Packaging & Disposables,SUP-001,40.97,64.76,Carton
+PRD-0132,ML-1132,Sanitizer Gel 1L (Standard),Janitorial & Sanitation,SUP-005,78.68,130.28,Roll
+PRD-0133,ML-1133,Straws Paper 500pk (Heavy Duty),Foodservice Supplies,SUP-009,10.75,16.11,Roll
+PRD-0134,ML-1134,Binder 2in 12pk (Bulk Pack),Office & Breakroom,SUP-012,10.76,16.92,Box
+PRD-0135,ML-1135,Reflective Traffic Cone (Eco),Safety & PPE,SUP-018,23.67,$34.51,Pack
+PRD-0136,ML-1136,Deli Container 16oz (Commercial),Packaging & Disposables,SUP-002,46.47,68.83,Carton
+PRD-0137,ML-1137,Urinal Screen 12pk (Pro),Janitorial & Sanitation,SUP-006,71.29,$116.17,Pack
+PRD-0138,ML-1138,Bamboo Skewer 500pk (Standard),Foodservice Supplies,SUP-007,47.77,76.66,Case
+PRD-0139,ML-1139,Desk Organizer Mesh (Heavy Duty),Office & Breakroom,SUP-011,27.22,38.12,Case
+PRD-0140,ML-1140,Lockout Tagout Kit (Bulk Pack),Safety & PPE,SUP-013,87.79,126.4,Case
+PRD-0141,ML-1141,Pizza Box 14in (Eco),Packaging & Disposables,SUP-002,28.42,43.26,Case
+PRD-0142,ML-1142,Broom Angled Commercial (Commercial),Janitorial & Sanitation,SUP-005,47.33,68.95,Pack
+PRD-0143,ML-1143,Thermometer Digital Probe (Pro),Foodservice Supplies,SUP-007,59.09,98.63,Case
+PRD-0144,ML-1144,Shredder Oil 16oz (Standard),Office & Breakroom,SUP-010,89.05,125.78,Case
+PRD-0145,ML-1145,Back Support Belt (Heavy Duty),Safety & PPE,SUP-015,56.58,93.49,Carton
+PRD-0146,ML-1146,Napkin Dispenser Pack (Bulk Pack),Packaging & Disposables,SUP-016,,125.39,Roll
+PRD-0147,ML-1147,Degreaser Concentrate 4L (Eco),Janitorial & Sanitation,SUP-005,17.01,27.42,Roll
+PRD-0148,ML-1148,Cutting Board NSF (Commercial),Foodservice Supplies,SUP-007,74.98,116.2,Case
+PRD-0149,ML-1149,Laminating Pouch 100pk (Pro),Office & Breakroom,SUP-011,52.98,83.63,Case
+PRD-0150,ML-1150,Hi-Vis Safety Vest (Standard),Safety & PPE,SUP-015,9.56,14.4,Carton
+PRD-0151,ML-1151,Kraft Takeout Box (Heavy Duty),Packaging & Disposables,SUP-001,44.7,66.54,Carton
+PRD-0152,ML-1152,All-Purpose Cleaner 4L (Bulk Pack),Janitorial & Sanitation,SUP-005,44.86,71.78,Pack
+PRD-0153,ML-1153,Canola Frying Oil 16L (Eco),Foodservice Supplies,SUP-009,75.98,117.12,Carton
+PRD-0154,ML-1154,Copy Paper 8.5x11 Case (Commercial),Office & Breakroom,SUP-011,44.87,71.76,Pack
+PRD-0155,ML-1155,N95 Respirator 20pk (Pro),Safety & PPE,SUP-015,79.62,129.72,Case
+PRD-0156,ML-1156,Compostable Cup 12oz (Standard),Packaging & Disposables,SUP-003,82.12,$119.33,Carton
+PRD-0157,ML-1157,Disinfectant Wipes Tub (Heavy Duty),Janitorial & Sanitation,SUP-017,36.59,55.92,Pack
+PRD-0158,ML-1158,Parchment Sheet 1000pk (Bulk Pack),Foodservice Supplies,SUP-007,49.21, 73.15 ,Pack
+PRD-0159,ML-1159,Medium Roast Coffee 2kg (Eco),Office & Breakroom,SUP-011,31.85,49.65,Pack
+PRD-0160,ML-1160,Safety Glasses Clear (Commercial),Safety & PPE,SUP-013,51.64,74.22,Box
+PRD-0161,ML-1161,Compostable Cup 16oz (Pro),Packaging & Disposables,SUP-016,49.3,79.25,Carton
+PRD-0162,ML-1162,Nitrile Gloves Box (Standard),Janitorial & Sanitation,SUP-017,45.92,63.61,Pack
+PRD-0163,ML-1163,Aluminum Foil 18in (Heavy Duty),Foodservice Supplies,SUP-007,42.27,61.42,Roll
+PRD-0164,ML-1164,Sparkling Water 24pk (Bulk Pack),Office & Breakroom,SUP-011,48.02,73.92,Carton
+PRD-0165,ML-1165,First Aid Kit 50-Person (Eco),safety & ppe,SUP-015,37.88,57.43,Pack
+PRD-0166,ML-1166,Corrugated Shipping Box (Commercial),Packaging & Disposables,SUP-003,27.75,44.3,Pack
+PRD-0167,ML-1167,2-Ply Bath Tissue 48pk (Pro),Janitorial & Sanitation,SUP-004,70.53,117.45,Box
+PRD-0168,ML-1168,Coffee Stirrer Wood 1000pk (Standard),Foodservice Supplies,SUP-007,26.57,40.53,Roll
+PRD-0169,ML-1169,Dry Erase Marker 12pk (Heavy Duty),Office & Breakroom,SUP-012,58.33,97.65,Box
+PRD-0170,ML-1170,Cut-Resistant Glove (Bulk Pack),Safety & PPE,SUP-015,27.49,39.42,Case
+PRD-0171,ML-1171,Stretch Wrap Roll 18in (Eco),Packaging & Disposables,SUP-002,31.4,52.51,Roll
+PRD-0172,ML-1172,Hardwound Paper Towel (Commercial),Janitorial & Sanitation,SUP-006,66.73,94.62,Carton
+PRD-0173,ML-1173,Espresso Cup Sleeve (Pro),Foodservice Supplies,SUP-007,81.37,126.3,Carton
+PRD-0174,ML-1174,Ballpoint Pen 50pk (Standard),Office & Breakroom,SUP-011,45.28,64.99,Case
+PRD-0175,ML-1175,Earplugs Foam 200pr (Heavy Duty),Safety & PPE,SUP-015,,132.65,Case
+PRD-0176,ML-1176,Packing Tape 2in (Bulk Pack),Packaging & Disposables,SUP-016,49.56,$76.97,Case
+PRD-0177,ML-1177,Heavy Duty Trash Bag (Eco),Janitorial & Sanitation,SUP-005,20.96,32.46,Pack
+PRD-0178,ML-1178,Portion Cup 2oz (Commercial),Foodservice Supplies,SUP-007,91.49,129.51,Carton
+PRD-0179,ML-1179,Sticky Notes 24pk (Pro),Office & Breakroom,SUP-012,58.28,91.24,Roll
+PRD-0180,ML-1180,Steel Toe Overshoe (Standard),Safety & PPE,SUP-018,46.12,69.77,Roll
+PRD-0181,ML-1181,Foil Pan Full Size (Heavy Duty),Packaging & Disposables,SUP-016,34.0,53.25,Roll
+PRD-0182,ML-1182,Neutral Floor Cleaner 4L (Bulk Pack),Janitorial & Sanitation,SUP-004,87.62,126.38,Box
+PRD-0183,ML-1183,Apron Bib Black (Eco),Foodservice Supplies,SUP-008,63.65,90.84,Box
+PRD-0184,ML-1184,Printer Toner Cartridge (Commercial),Office & Breakroom,SUP-012,14.77,20.39,Carton
+PRD-0185,ML-1185,Spill Kit Universal (Pro),Safety & PPE,SUP-018,32.82,47.57,Pack
+PRD-0186,ML-1186,Paper Bag w/ Handles (Standard),Packaging & Disposables,SUP-016,14.44,20.94,Pack
+PRD-0187,ML-1187,Microfiber Cloth 24pk (Heavy Duty),Janitorial & Sanitation,SUP-005,44.0,67.91,Box
+PRD-0188,ML-1188,Chef Hairnet 100pk (Bulk Pack),Foodservice Supplies,SUP-008,77.52,108.64,Box
+PRD-0189,ML-1189,File Folder Letter 100pk (Eco),Office & Breakroom,SUP-011,58.19,94.69,Pack
+PRD-0190,ML-1190,Caution Wet Floor Sign (Commercial),Safety & PPE,SUP-018,18.88,29.96,Carton
+PRD-0191,ML-1191,Biodegradable Cutlery Kit (Pro),Packaging & Disposables,SUP-003,50.29,76.85,Case
+PRD-0192,ML-1192,Foaming Hand Soap 1L (Standard),Janitorial & Sanitation,SUP-004,82.77,132.46,Roll
+PRD-0193,ML-1193,Food Prep Glove Vinyl (Heavy Duty),Foodservice Supplies,SUP-008,10.66,15.44,Roll
+PRD-0194,ML-1194,Tea Assortment 120ct (Bulk Pack),Office & Breakroom,SUP-012,87.89,147.64,Pack
+PRD-0195,ML-1195,Hard Hat CSA Class E (Eco),Safety & PPE,SUP-013,72.22,103.46,Roll
+PRD-0196,ML-1196,Thermal Receipt Roll (Commercial),Packaging & Disposables,SUP-016,84.99,121.91,Roll
+PRD-0197,ML-1197,Mop Head Cotton 24oz (Pro),Janitorial & Sanitation,SUP-017,61.5,93.94,Case
+PRD-0198,ML-1198,Ketchup Packet 500pk (Standard),Foodservice Supplies,SUP-008,37.55,55.57,Case
+PRD-0199,ML-1199,Creamer Cups 360ct (Heavy Duty),Office & Breakroom,SUP-010,36.04,57.24,Pack
+PRD-0200,ML-1200,Disposable Coverall (Bulk Pack),Safety & PPE,SUP-018,76.43,118.09,Carton
+PRD-0005,ML-1005,N95 Respirator 20pk (Pro),Safety & PPE,SUP-013,89.76,134.06,Roll
+PRD-0020,ML-1020,Cut-Resistant Glove (Bulk Pack),Safety & PPE,SUP-018,16.09,22.43,Case

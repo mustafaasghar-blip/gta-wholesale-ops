@@ -1,0 +1,98 @@
+expense_id,expense_month,category,description,amount,payment_method,is_fixed
+EXP-0001,2025-12,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0002,2025-12,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0003,2025-12,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0004,2025-12,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4979.93,Corporate Card,0
+EXP-0005,2025-12,Facility & Rent,Utilities & Hydro,2082.02,Auto-Debit,0
+EXP-0006,2025-12,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0007,2025-12,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0008,2025-12,Marketing,Digital Marketing & Trade Shows,2535.49,Corporate Card,0
+EXP-0009,2026-01,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0010,2026-01,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0011,2026-01,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0012,2026-01,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),5446.74,Corporate Card,0
+EXP-0013,2026-01,Facility & Rent,Utilities & Hydro,2297.39,Auto-Debit,0
+EXP-0014,2026-01,Insurance & Legal,Commercial Insurance,1950.00,EFT,1
+EXP-0015,2026-01,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0016,2026-01,Marketing,Digital Marketing & Trade Shows,2760.51,Corporate Card,0
+EXP-0017,2026-02,Facility & Rent,Warehouse Lease (Mississauga),"$14,500.00",EFT,1
+EXP-0018,2026-02,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0019,2026-02,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0020,2026-02,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),5086.93,Corporate Card,0
+EXP-0021,2026-02,Facility & Rent,Utilities & Hydro,1940.6,Auto-Debit,0
+EXP-0022,2026-02,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0023,2026-02,Software & IT,"ERP, CRM & Cloud Software",1350.00,Corporate Card,1
+EXP-0024,2026-02,Marketing,Digital Marketing & Trade Shows,2221.98,Corporate Card,0
+EXP-0025,2026-03,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0026,2026-03,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0027,2026-03,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0028,2026-03,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),5481.17,Corporate Card,0
+EXP-0029,2026-03,Facility & Rent,Utilities & Hydro,2337.02,Auto-Debit,0
+EXP-0030,2026-03,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0031,2026-03,Software & IT,"ERP, CRM & Cloud Software", 1350.00 ,Corporate Card,1
+EXP-0032,2026-03,Marketing,Digital Marketing & Trade Shows,2607.25,Corporate Card,0
+EXP-0033,2026-04,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0034,2026-04,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0035,2026-04,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0036,2026-04,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4406.74,Corporate Card,0
+EXP-0037,2026-04,Facility & Rent,Utilities & Hydro,2459.48,Auto-Debit,0
+EXP-0038,2026-04,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0039,2026-04,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0040,2026-04,Marketing,Digital Marketing & Trade Shows,2334.15,Corporate Card,0
+EXP-0041,2026-05,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0042,2026-05,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0043,2026-05,Payroll & Benefits,Sales & Admin Salaries,"$16,200.00",Direct Deposit,1
+EXP-0044,2026-05,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),"$4,665.32",Corporate Card,0
+EXP-0045,2026-05,Facility & Rent,Utilities & Hydro,2308.24,Auto-Debit,0
+EXP-0046,2026-05,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0047,2026-05,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0048,2026-05,Marketing,Digital Marketing & Trade Shows,2680.41,Corporate Card,0
+EXP-0049,2026-06,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0050,2026-06,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0051,2026-06,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0052,2026-06,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4228.59,Corporate Card,0
+EXP-0053,2026-06,Facility & Rent,Utilities & Hydro,2192.32,Auto-Debit,0
+EXP-0054,2026-06,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0055,2026-06,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0056,2026-06,Marketing,Digital Marketing & Trade Shows,2740.91,Corporate Card,0
+EXP-0057,2026-07,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0058,2026-07,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0059,2026-07,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0060,2026-07,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4527.85,Corporate Card,0
+EXP-0061,2026-07,Facility & Rent,Utilities & Hydro,2467.35,Auto-Debit,0
+EXP-0062,2026-07,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0063,2026-07,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0064,2026-07,Marketing,Digital Marketing & Trade Shows,2546.47,Corporate Card,0
+EXP-0065,2026-08,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0066,2026-08,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0067,2026-08,Payroll & Benefits,Sales & Admin Salaries,16200.00,Direct Deposit,1
+EXP-0068,2026-08,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4974.79,Corporate Card,0
+EXP-0069,2026-08,Facility & Rent,Utilities & Hydro,1921.95,Auto-Debit,0
+EXP-0070,2026-08,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0071,2026-08,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0072,2026-08,Marketing,Digital Marketing & Trade Shows,2727.52,Corporate Card,0
+EXP-0073,2026-09,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0074,2026-09,Payroll & Benefits,Warehouse & Delivery Payroll,28500.0,Direct Deposit,1
+EXP-0075,2026-09,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0076,2026-09,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4964.11,Corporate Card,0
+EXP-0077,2026-09,Facility & Rent,Utilities & Hydro,2346.31,Auto-Debit,0
+EXP-0078,2026-09,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0079,2026-09,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0080,2026-09,Marketing,Digital Marketing & Trade Shows,2717.63,Corporate Card,0
+EXP-0081,2026-10,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0082,2026-10,Payroll & Benefits,Warehouse & Delivery Payroll,28500.00,Direct Deposit,1
+EXP-0083,2026-10,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0084,2026-10,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),5535.0,Corporate Card,0
+EXP-0085,2026-10,Facility & Rent,Utilities & Hydro,2244.58,Auto-Debit,0
+EXP-0086,2026-10,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0087,2026-10,Software & IT,"ERP, CRM & Cloud Software",1350.0,Corporate Card,1
+EXP-0088,2026-10,Marketing,Digital Marketing & Trade Shows,2651.6,Corporate Card,0
+EXP-0089,2026-11,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
+EXP-0090,2026-11,Payroll & Benefits,Warehouse & Delivery Payroll, 28500.00 ,Direct Deposit,1
+EXP-0091,2026-11,Payroll & Benefits,Sales & Admin Salaries,16200.0,Direct Deposit,1
+EXP-0092,2026-11,Logistics & Fleet,Fleet Fuel & Maintenance (GTA),4938.55,Corporate Card,0
+EXP-0093,2026-11,Facility & Rent,Utilities & Hydro,2080.45,Auto-Debit,0
+EXP-0094,2026-11,Insurance & Legal,Commercial Insurance,1950.0,EFT,1
+EXP-0095,2026-11,Software & IT,"ERP, CRM & Cloud Software", 1350.00 ,Corporate Card,1
+EXP-0096,2026-11,Marketing,Digital Marketing & Trade Shows,2432.98,Corporate Card,0
+EXP-0001,2025-12,Facility & Rent,Warehouse Lease (Mississauga),14500.0,EFT,1
